@@ -1,0 +1,30 @@
+{
+ "made_from": "all 29,324 NIH study patients, phase 6, 27 December 2026 14:05 Indian time",
+ "phase6_final_rule_sha256": "58e4475f8a2cced9708f7c62665d48c8a43d2bceca4a62c1d4b342a1b240c4b7",
+ "rule": {
+  "Cardiomegaly": {
+   "usual_cut_off": 3.587666,
+   "usual_half_width": 5.620388,
+   "band_low": -3.1347140000000007,
+   "band_high": 4.7541780000000005
+  },
+  "Pleural effusion": {
+   "usual_cut_off": -2.356436,
+   "usual_half_width": 3.340304,
+   "band_low": -6.992326,
+   "band_high": -1.238522
+  },
+  "Atelectasis": {
+   "usual_cut_off": 3.744726000000001,
+   "usual_half_width": 1.4873579999999995,
+   "band_low": 0.194524,
+   "band_high": 7.840592000000001
+  },
+  "Pneumothorax": {
+   "usual_cut_off": -7.2740160000000005,
+   "usual_half_width": 0.2739339999999997,
+   "band_low": -8.382482,
+   "band_high": -5.713606
+  }
+ }
+}

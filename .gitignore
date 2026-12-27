@@ -1,0 +1,20 @@
+# data, scores and patient-level tables must never be committed
+/datasets/
+/work/
+/env/
+*.parquet
+*.dcm
+*.png
+*.jpg
+*.jpeg
+*_study.csv
+*scores_*.csv
+slake_matches.csv
+slake_patients.csv
+phase3_started_*.json
+# secrets and local files
+.env
+*.token
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/

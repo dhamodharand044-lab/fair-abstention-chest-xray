@@ -1,0 +1,13 @@
+{
+ "sick": 433,
+ "healthy": 1000,
+ "rank_agreement": {
+  "all": 0.9187586958977713,
+  "women, sick": 0.9688726996774805,
+  "women, healthy": 0.8694034497207387,
+  "men, sick": 0.9821046628401036,
+  "men, healthy": 0.8621940891725298
+ },
+ "difference_persists_at_16_bit": true,
+ "compression_changed_the_difference": true
+}

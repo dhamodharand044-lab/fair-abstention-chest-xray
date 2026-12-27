@@ -1,0 +1,13 @@
+dataset,step,n
+NIH,X-rays,112120
+NIH,patients,30805
+TAIX-Ray,X-rays,42928
+TAIX-Ray,patients,9545
+RSNA,X-rays with a final reading,29684
+RSNA,matched to an NIH X-ray,29684
+nih,adult X-rays,106718
+nih,study patients,29324
+rsna,adult X-rays,28198
+rsna,study patients,11661
+taix,adult X-rays,42666
+taix,study patients,9438

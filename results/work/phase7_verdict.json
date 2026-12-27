@@ -1,0 +1,52 @@
+{
+ "A1 unchanged": {
+  "rule_1_safety": {
+   "pass": true,
+   "pairs_shown": 10,
+   "pairs_broken": 0
+  },
+  "rule_2_cost": {
+   "pass": true,
+   "referred_per_finding": 0.2934414070777707,
+   "interval": [
+    0.2868192413646959,
+    0.3002225047679593
+   ]
+  },
+  "rule_3_better_than_equal_referrals": {
+   "pass": true,
+   "worst_off_ours": 0.007016361541271959,
+   "worst_off_equal_referrals": 0.030436213447185827,
+   "difference": -0.023419851905913867,
+   "interval": [
+    -0.030269490114934624,
+    -0.017912598080080326
+   ]
+  }
+ },
+ "A2 full local": {
+  "rule_1_safety": {
+   "pass": false,
+   "pairs_shown": 9,
+   "pairs_broken": 0
+  },
+  "rule_2_cost": {
+   "pass": false,
+   "referred_per_finding": 0.378099173553719,
+   "interval": [
+    0.33974094087730455,
+    0.4686400720491629
+   ]
+  },
+  "rule_3_better_than_equal_referrals": {
+   "pass": true,
+   "worst_off_ours": 0.04347622704542731,
+   "worst_off_equal_referrals": 0.11081315752459067,
+   "difference": -0.06733693047916336,
+   "interval": [
+    -0.08902762428115803,
+    -0.05043614787548245
+   ]
+  }
+ }
+}

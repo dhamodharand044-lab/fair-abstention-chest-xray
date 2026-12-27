@@ -1,0 +1,22 @@
+model,data,finding,patients,sick,healthy,auroc,low,high,rank_formula
+medgemma,nih,Cardiomegaly,all,710,28614,0.9208,0.9121,0.9293,0.9208
+medgemma,nih,Cardiomegaly,"without the 2,000 quick-test patients",521,26803,0.9178,0.9066,0.9268,
+medgemma,nih,Pleural effusion,all,1705,27619,0.9026,0.894,0.9113,0.9026
+medgemma,nih,Pleural effusion,"without the 2,000 quick-test patients",1279,26045,0.9043,0.8947,0.9135,
+medgemma,nih,Atelectasis,all,1921,27403,0.8123,0.803,0.8211,0.8123
+medgemma,nih,Atelectasis,"without the 2,000 quick-test patients",1447,25877,0.8137,0.8036,0.8241,
+medgemma,nih,Pneumothorax,all,433,28891,0.7675,0.7382,0.7951,0.7675
+medgemma,nih,Pneumothorax,"without the 2,000 quick-test patients",326,26998,0.7547,0.7179,0.7863,
+medgemma,rsna,Lung opacity,all,1420,10241,0.8982,0.8909,0.9055,0.8982
+medgemma,taix,Cardiomegaly,all,4175,3766,0.8465,0.8374,0.8549,0.8465
+medgemma,taix,Pleural effusion,all,4602,3503,0.8924,0.8858,0.899,0.8924
+medgemma,taix,Atelectasis,all,6905,1783,0.7514,0.7391,0.7639,0.7514
+medgemma,taix,Lung opacity,all,3326,5136,0.7896,0.78,0.7995,0.7896
+qwen,nih,Cardiomegaly,all,710,7320,0.8154,0.8003,0.8318,
+qwen,nih,Cardiomegaly,"without the 2,000 quick-test patients",521,5509,0.8094,0.7904,0.8247,
+qwen,nih,Pleural effusion,all,1705,6325,0.864,0.8533,0.873,
+qwen,nih,Pleural effusion,"without the 2,000 quick-test patients",1279,4751,0.8632,0.8528,0.8743,
+qwen,nih,Atelectasis,all,1921,6109,0.7423,0.7297,0.7537,
+qwen,nih,Atelectasis,"without the 2,000 quick-test patients",1447,4583,0.741,0.7264,0.7538,
+qwen,nih,Pneumothorax,all,433,7597,0.7615,0.738,0.7866,
+qwen,nih,Pneumothorax,"without the 2,000 quick-test patients",326,5704,0.7633,0.7349,0.7943,

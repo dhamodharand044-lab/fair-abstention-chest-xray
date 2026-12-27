@@ -1,0 +1,4 @@
+dataset,median_age,min_age,max_age,female,ap_view
+nih,49.0,18.0,95.0,0.461,0.169
+rsna,50.0,18.0,92.0,0.452,0.268
+taix,69.344,18.001,102.349,0.364,1.0

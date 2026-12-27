@@ -1,0 +1,5 @@
+finding,sick,test_mix,test_mix_low,test_mix_high,natural_mix,natural_mix_low,natural_mix_high,one_prompt,rating,prompt_spread
+Cardiomegaly,189,0.921,0.9014,0.9374,0.935,0.9173,0.9492,0.9346,0.913,4.8965
+Pleural effusion,426,0.8752,0.852,0.895,0.9045,0.8837,0.9216,0.9072,0.896,2.8537
+Atelectasis,474,0.7361,0.7146,0.7569,0.8211,0.8011,0.84,0.8187,0.7364,2.6568
+Pneumothorax,107,0.8035,0.7531,0.8492,0.8106,0.7583,0.8576,0.8157,0.8248,2.8715

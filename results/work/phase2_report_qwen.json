@@ -1,0 +1,33 @@
+{
+ "model": "qwen",
+ "seconds_per_xray": 2.253,
+ "wording": "70107422",
+ "median_answer_mass": {
+  "mass|0": 1.0,
+  "mass|1": 1.0,
+  "mass|2": 1.0,
+  "mass|3": 1.0,
+  "mass|4": 1.0,
+  "mass|rating": 1.0
+ },
+ "main_run_xrays": 8030,
+ "main_run_hours": 5.0,
+ "tokens_match": true,
+ "ordinary_seconds": 33.98,
+ "repeat_max_diff": 0.0,
+ "fast_vs_ordinary_max_diff": 0.4985694885253906,
+ "fast_vs_ordinary_rank_agreement": 0.9996851149618393,
+ "error_of_mean_score": 0.05859636613528826,
+ "spread_between_xrays": 4.5845260578145695,
+ "gate": {
+  "3 of 4 findings at AUROC 0.70 or more, test mix": false,
+  "3 of 4 findings at AUROC 0.70 or more, natural mix": true,
+  "yes/no answers hold at least 80% of the probability": true,
+  "rating digits hold at least 80% (if not, only the rating is dropped)": true,
+  "fast method ranks answers as the ordinary one does (0.99 or more)": true,
+  "fast method error is at most 10% of the spread between X-rays": true,
+  "same X-ray twice gives the same score (within 0.05)": true,
+  "prompt tokens identical": true
+ },
+ "peak_video_memory_gb": 4.1
+}

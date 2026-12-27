@@ -1,0 +1,15 @@
+# On Windows, install torch and torchvision first, from PyTorch's own index, or you get
+# the version without GPU support:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+transformers>=5.20
+accelerate
+bitsandbytes
+torchxrayvision
+pyarrow==23.0.1
+numpy
+pandas
+scipy
+pillow
+pytest

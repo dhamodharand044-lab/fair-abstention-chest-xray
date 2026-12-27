@@ -1,0 +1,73 @@
+{
+ "patients_with_a_finding": 4030,
+ "patients_without": 25294,
+ "scored": 8030,
+ "scored_twice": 0,
+ "all_with_a_finding_scored": true,
+ "same_4000_as_the_seeded_draw": true,
+ "same_1000_as_the_quick_test": true,
+ "quick_test_patients_inside_the_4000": 1000,
+ "quick_test_is_the_first_1000_of_the_same_draw": true,
+ "weight": 6.3235,
+ "other_seeds": {
+  "expected_share": 0.15814027041986242,
+  "average_share": 0.15814027041986242,
+  "spread_against_chance": 1.0011661893892445
+ },
+ "looks_like_everybody": [
+  {
+   "what": "MedGemma score, Cardiomegaly",
+   "all_25294": -2.938310984581323,
+   "the_4000": -3.0323297015,
+   "standard_errors_apart": -1.3008150844066138
+  },
+  {
+   "what": "MedGemma score, Pleural effusion",
+   "all_25294": -5.453848434964813,
+   "the_4000": -5.5363225705,
+   "standard_errors_apart": -1.4553997885128631
+  },
+  {
+   "what": "MedGemma score, Atelectasis",
+   "all_25294": 1.9767871307029337,
+   "the_4000": 1.969284206,
+   "standard_errors_apart": -0.15067863420229735
+  },
+  {
+   "what": "MedGemma score, Pneumothorax",
+   "all_25294": -6.6953201366331925,
+   "the_4000": -6.698355952,
+   "standard_errors_apart": -0.08934325026711853
+  },
+  {
+   "what": "bedside view",
+   "all_25294": 0.1536728077805013,
+   "the_4000": 0.1485,
+   "standard_errors_apart": -0.9886901846919868
+  },
+  {
+   "what": "number of NIH labels",
+   "all_25294": 0.2641733217363802,
+   "the_4000": 0.264,
+   "standard_errors_apart": -0.022140276144438482
+  }
+ ],
+ "medgemma_auroc": {
+  "Cardiomegaly": {
+   "all_patients": 0.9208397445552605,
+   "sample_with_weights": 0.9237241117565399
+  },
+  "Pleural effusion": {
+   "all_patients": 0.9026341677533178,
+   "sample_with_weights": 0.9050369675546008
+  },
+  "Atelectasis": {
+   "all_patients": 0.812250899547945,
+   "sample_with_weights": 0.8152934500611029
+  },
+  "Pneumothorax": {
+   "all_patients": 0.7674666019920537,
+   "sample_with_weights": 0.7652913781295851
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "rule_1_safety": {
+  "pass": true,
+  "pairs_shown": 17,
+  "pairs_broken": 0,
+  "confidence": "about 95%"
+ },
+ "rule_2_cost": {
+  "pass": false,
+  "referred_per_finding": 0.5280742736325195,
+  "interval": [
+   0.4711149570317828,
+   0.6358106840812986
+  ],
+  "referred_for_at_least_one": 0.9552243895785022,
+  "interval_at_least_one": [
+   0.942436229709453,
+   0.9780043650252354
+  ]
+ },
+ "rule_3_better_than_equal_referrals": {
+  "pass": false,
+  "worst_off_ours": 0.043278614163049886,
+  "worst_off_equal_referrals": 0.046534809208326255,
+  "difference": -0.0032561950452763694,
+  "interval": [
+   -0.009513448280290921,
+   0.0030382364059435996
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+size,finding,repeats,observed_at_or_below_10_in_every_group,limit_at_or_below_10_in_every_group,Women limit at or below 10,Men limit at or below 10,18-39 limit at or below 10,40-64 limit at or below 10,65+ limit at or below 10,Women tested,Men tested,18-39 tested,40-64 tested,65+ tested,best_possible_limit_18-39
+100,Cardiomegaly,200,1.0,0.0,1.0,1.0,0.0,1.0,1.0,1307,2565,50,1186,2670,0.10054508337476259
+100,Pleural effusion,200,1.0,0.68,1.0,1.0,0.68,1.0,1.0,1617,2646,91,1363,2848,0.05656071565919934
+200,Cardiomegaly,200,1.0,0.0,1.0,1.0,0.0,1.0,1.0,1239,2417,50,1086,2570,0.10054508337476259
+200,Pleural effusion,200,0.99,0.0,1.0,1.0,0.0,1.0,1.0,1522,2494,50,1263,2748,0.10054508337476259
+300,Cardiomegaly,200,1.0,0.0,1.0,1.0,0.0,1.0,1.0,1171,2274,50,986,2470,0.10054508337476259
+300,Pleural effusion,200,0.985,0.0,1.0,1.0,0.0,1.0,1.0,1442,2347,50,1163,2648,0.10054508337476259

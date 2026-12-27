@@ -1,0 +1,5 @@
+finding,sick,auroc,low,high,auroc_one_prompt,auroc_rating,prompt_spread
+Cardiomegaly,189,0.6322,0.5965,0.6686,0.6322,0.6322,0.0
+Pleural effusion,426,0.7953,0.7701,0.8192,0.7953,0.7953,0.0
+Atelectasis,474,0.6419,0.6145,0.6699,0.6419,0.6419,0.0
+Pneumothorax,107,0.5952,0.5401,0.6452,0.5952,0.5952,0.0

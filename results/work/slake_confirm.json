@@ -1,0 +1,16 @@
+{
+ "confirmed": true,
+ "slake_chest_xrays": 179,
+ "right_pairs_lowest_correlation": 0.9999999999999998,
+ "right_pairs_largest_mean_difference_in_grey_levels": 0.0,
+ "right_pairs_identical_in_every_pixel": 179,
+ "wrong_pairs_highest_correlation": 0.9614251319327234,
+ "best_other_patient_thumbnail_correlation": 0.9712644219398499,
+ "picture_sizes": [
+  "1024x1024"
+ ],
+ "copies_under_another_patient": 0,
+ "patients_in_slake": 177,
+ "study_patients_left_out": 170,
+ "study_xrays_that_are_in_slake_themselves": 35
+}

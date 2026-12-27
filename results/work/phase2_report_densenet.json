@@ -1,0 +1,22 @@
+{
+ "model": "densenet",
+ "seconds_per_xray": 0.07,
+ "median_answer_mass": 1.0,
+ "main_run_xrays": 45217,
+ "main_run_hours": 0.9,
+ "ordinary_seconds": 0.07,
+ "repeat_max_diff": 0.0,
+ "fast_vs_ordinary_max_diff": 0.0,
+ "fast_vs_ordinary_rank_agreement": 1.0,
+ "error_of_mean_score": 0.0,
+ "spread_between_xrays": 1.8127883284190758,
+ "gate": {
+  "at least 3 of 4 findings with AUROC 0.70 or more": false,
+  "yes/no answers hold at least 80% of the probability": true,
+  "fast method ranks answers as the ordinary one does (0.99 or more)": true,
+  "fast method error is at most 10% of the spread between X-rays": true,
+  "same X-ray twice gives the same score (within 0.05)": true,
+  "prompt tokens identical": true
+ },
+ "peak_video_memory_gb": 0.05
+}

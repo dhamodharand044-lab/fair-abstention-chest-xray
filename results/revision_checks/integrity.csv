@@ -1,0 +1,4 @@
+data,patients,unique_patients,unique_images,sexes,missing_sex_or_age,youngest,oldest,age_group_wrong,folds,largest_fold_difference_in_a_cell
+nih,29324,29324,29324,Female/Male,0,18.0,95.0,0,0/1/2/3/4,1
+rsna,11661,11661,11661,Female/Male,0,18.0,92.0,0,0/1/2/3/4,1
+taix,9438,9438,9438,Female/Male,0,18.001368925393567,102.34907597535934,0,0/1/2/3/4,1

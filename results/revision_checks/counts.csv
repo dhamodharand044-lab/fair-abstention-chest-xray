@@ -1,0 +1,541 @@
+data,rule,group,finding,patients,positive,positive_absent,positive_referred,positive_present,negative,negative_absent,negative_referred,negative_present,neither,neither_absent,neither_referred,neither_present,positive_below_cut_off
+NIH,no abstention,All,Cardiomegaly,29324,710,140,0,570,28614,24935,0,3679,0,0,0,0,140
+NIH,no abstention,All,Pleural effusion,29324,1705,340,0,1365,27619,24139,0,3480,0,0,0,0,340
+NIH,no abstention,All,Atelectasis,29324,1921,384,0,1537,27403,18976,0,8427,0,0,0,0,384
+NIH,no abstention,All,Pneumothorax,29324,433,86,0,347,28891,14920,0,13971,0,0,0,0,86
+NIH,no abstention,Women,Cardiomegaly,13532,412,73,0,339,13120,11195,0,1925,0,0,0,0,73
+NIH,no abstention,Women,Pleural effusion,13532,850,169,0,681,12682,11090,0,1592,0,0,0,0,169
+NIH,no abstention,Women,Atelectasis,13532,770,163,0,607,12762,9093,0,3669,0,0,0,0,163
+NIH,no abstention,Women,Pneumothorax,13532,251,66,0,185,13281,7845,0,5436,0,0,0,0,66
+NIH,no abstention,Men,Cardiomegaly,15792,298,67,0,231,15494,13740,0,1754,0,0,0,0,67
+NIH,no abstention,Men,Pleural effusion,15792,855,171,0,684,14937,13049,0,1888,0,0,0,0,171
+NIH,no abstention,Men,Atelectasis,15792,1151,221,0,930,14641,9883,0,4758,0,0,0,0,221
+NIH,no abstention,Men,Pneumothorax,15792,182,20,0,162,15610,7075,0,8535,0,0,0,0,20
+NIH,no abstention,18-39,Cardiomegaly,9072,173,31,0,142,8899,7992,0,907,0,0,0,0,31
+NIH,no abstention,18-39,Pleural effusion,9072,351,68,0,283,8721,7978,0,743,0,0,0,0,68
+NIH,no abstention,18-39,Atelectasis,9072,325,67,0,258,8747,6966,0,1781,0,0,0,0,67
+NIH,no abstention,18-39,Pneumothorax,9072,116,24,0,92,8956,4918,0,4038,0,0,0,0,24
+NIH,no abstention,40-64,Cardiomegaly,16296,381,84,0,297,15915,13922,0,1993,0,0,0,0,84
+NIH,no abstention,40-64,Pleural effusion,16296,1020,213,0,807,15276,13287,0,1989,0,0,0,0,213
+NIH,no abstention,40-64,Atelectasis,16296,1179,240,0,939,15117,10266,0,4851,0,0,0,0,240
+NIH,no abstention,40-64,Pneumothorax,16296,247,51,0,196,16049,8369,0,7680,0,0,0,0,51
+NIH,no abstention,65+,Cardiomegaly,3956,156,25,0,131,3800,3021,0,779,0,0,0,0,25
+NIH,no abstention,65+,Pleural effusion,3956,334,59,0,275,3622,2874,0,748,0,0,0,0,59
+NIH,no abstention,65+,Atelectasis,3956,417,77,0,340,3539,1744,0,1795,0,0,0,0,77
+NIH,no abstention,65+,Pneumothorax,3956,70,11,0,59,3886,1633,0,2253,0,0,0,0,11
+NIH,"usual, 20%",All,Cardiomegaly,29324,710,44,203,463,28614,21175,5639,1800,0,0,0,0,140
+NIH,"usual, 20%",All,Pleural effusion,29324,1705,167,294,1244,27619,19706,5561,2352,0,0,0,0,340
+NIH,"usual, 20%",All,Atelectasis,29324,1921,205,358,1358,27403,15841,5510,6052,0,0,0,0,384
+NIH,"usual, 20%",All,Pneumothorax,29324,433,68,35,330,28891,11670,5827,11394,0,0,0,0,86
+NIH,"usual, 20%",Women,Cardiomegaly,13532,412,23,110,279,13120,9402,2783,935,0,0,0,0,73
+NIH,"usual, 20%",Women,Pleural effusion,13532,850,90,134,626,12682,8859,2766,1057,0,0,0,0,169
+NIH,"usual, 20%",Women,Atelectasis,13532,770,86,159,525,12762,7746,2432,2584,0,0,0,0,163
+NIH,"usual, 20%",Women,Pneumothorax,13532,251,50,27,174,13281,6435,2393,4453,0,0,0,0,66
+NIH,"usual, 20%",Men,Cardiomegaly,15792,298,21,93,184,15494,11773,2856,865,0,0,0,0,67
+NIH,"usual, 20%",Men,Pleural effusion,15792,855,77,160,618,14937,10847,2795,1295,0,0,0,0,171
+NIH,"usual, 20%",Men,Atelectasis,15792,1151,119,199,833,14641,8095,3078,3468,0,0,0,0,221
+NIH,"usual, 20%",Men,Pneumothorax,15792,182,18,8,156,15610,5235,3434,6941,0,0,0,0,20
+NIH,"usual, 20%",18-39,Cardiomegaly,9072,173,7,52,114,8899,6975,1498,426,0,0,0,0,31
+NIH,"usual, 20%",18-39,Pleural effusion,9072,351,39,57,255,8721,6966,1249,506,0,0,0,0,68
+NIH,"usual, 20%",18-39,Atelectasis,9072,325,35,63,227,8747,6166,1305,1276,0,0,0,0,67
+NIH,"usual, 20%",18-39,Pneumothorax,9072,116,20,8,88,8956,3719,2094,3143,0,0,0,0,24
+NIH,"usual, 20%",40-64,Cardiomegaly,16296,381,31,114,236,15915,11788,3169,958,0,0,0,0,84
+NIH,"usual, 20%",40-64,Pleural effusion,16296,1020,100,188,732,15276,10767,3188,1321,0,0,0,0,213
+NIH,"usual, 20%",40-64,Atelectasis,16296,1179,133,211,835,15117,8468,3190,3459,0,0,0,0,240
+NIH,"usual, 20%",40-64,Pneumothorax,16296,247,38,25,184,16049,6626,3114,6309,0,0,0,0,51
+NIH,"usual, 20%",65+,Cardiomegaly,3956,156,6,37,113,3800,2412,972,416,0,0,0,0,25
+NIH,"usual, 20%",65+,Pleural effusion,3956,334,28,49,257,3622,1973,1124,525,0,0,0,0,59
+NIH,"usual, 20%",65+,Atelectasis,3956,417,37,84,296,3539,1207,1015,1317,0,0,0,0,77
+NIH,"usual, 20%",65+,Pneumothorax,3956,70,10,2,58,3886,1325,619,1942,0,0,0,0,11
+NIH,"usual, 30%",All,Cardiomegaly,29324,710,26,291,393,28614,18839,8492,1283,0,0,0,0,140
+NIH,"usual, 30%",All,Pleural effusion,29324,1705,113,375,1217,27619,17007,8441,2171,0,0,0,0,340
+NIH,"usual, 30%",All,Atelectasis,29324,1921,163,517,1241,27403,14009,8280,5114,0,0,0,0,384
+NIH,"usual, 30%",All,Pneumothorax,29324,433,62,46,325,28891,9818,8773,10300,0,0,0,0,86
+NIH,"usual, 30%",Women,Cardiomegaly,13532,412,14,164,234,13120,8398,4055,667,0,0,0,0,73
+NIH,"usual, 30%",Women,Pleural effusion,13532,850,64,174,612,12682,7544,4169,969,0,0,0,0,169
+NIH,"usual, 30%",Women,Atelectasis,13532,770,73,219,478,12762,6951,3626,2185,0,0,0,0,163
+NIH,"usual, 30%",Women,Pneumothorax,13532,251,47,35,169,13281,5629,3586,4066,0,0,0,0,66
+NIH,"usual, 30%",Men,Cardiomegaly,15792,298,12,127,159,15494,10441,4437,616,0,0,0,0,67
+NIH,"usual, 30%",Men,Pleural effusion,15792,855,49,201,605,14937,9463,4272,1202,0,0,0,0,171
+NIH,"usual, 30%",Men,Atelectasis,15792,1151,90,298,763,14641,7058,4654,2929,0,0,0,0,221
+NIH,"usual, 30%",Men,Pneumothorax,15792,182,15,11,156,15610,4189,5187,6234,0,0,0,0,20
+NIH,"usual, 30%",18-39,Cardiomegaly,9072,173,4,75,94,8899,6277,2331,291,0,0,0,0,31
+NIH,"usual, 30%",18-39,Pleural effusion,9072,351,30,70,251,8721,6269,1999,453,0,0,0,0,68
+NIH,"usual, 30%",18-39,Atelectasis,9072,325,29,90,206,8747,5593,2064,1090,0,0,0,0,67
+NIH,"usual, 30%",18-39,Pneumothorax,9072,116,18,13,85,8956,3044,3139,2773,0,0,0,0,24
+NIH,"usual, 30%",40-64,Cardiomegaly,16296,381,20,161,200,15915,10547,4688,680,0,0,0,0,84
+NIH,"usual, 30%",40-64,Pleural effusion,16296,1020,63,238,719,15276,9221,4825,1230,0,0,0,0,213
+NIH,"usual, 30%",40-64,Atelectasis,16296,1179,107,315,757,15117,7449,4753,2915,0,0,0,0,240
+NIH,"usual, 30%",40-64,Pneumothorax,16296,247,35,30,182,16049,5649,4680,5720,0,0,0,0,51
+NIH,"usual, 30%",65+,Cardiomegaly,3956,156,2,55,99,3800,2015,1473,312,0,0,0,0,25
+NIH,"usual, 30%",65+,Pleural effusion,3956,334,20,67,247,3622,1517,1617,488,0,0,0,0,59
+NIH,"usual, 30%",65+,Atelectasis,3956,417,27,112,278,3539,967,1463,1109,0,0,0,0,77
+NIH,"usual, 30%",65+,Pneumothorax,3956,70,9,3,58,3886,1125,954,1807,0,0,0,0,11
+NIH,pooled band,All,Cardiomegaly,29324,710,50,31,629,28614,21587,1490,5537,0,0,0,0,140
+NIH,pooled band,All,Pleural effusion,29324,1705,139,98,1468,27619,18343,3937,5339,0,0,0,0,340
+NIH,pooled band,All,Atelectasis,29324,1921,154,495,1272,27403,13740,8365,5298,0,0,0,0,384
+NIH,pooled band,All,Pneumothorax,29324,433,25,136,272,28891,3834,19461,5596,0,0,0,0,86
+NIH,pooled band,Women,Cardiomegaly,13532,412,25,19,368,13120,9596,682,2842,0,0,0,0,73
+NIH,pooled band,Women,Pleural effusion,13532,850,80,40,730,12682,8195,1951,2536,0,0,0,0,169
+NIH,pooled band,Women,Atelectasis,13532,770,67,214,489,12762,6831,3666,2265,0,0,0,0,163
+NIH,pooled band,Women,Pneumothorax,13532,251,15,105,131,13281,2560,8426,2295,0,0,0,0,66
+NIH,pooled band,Men,Cardiomegaly,15792,298,25,12,261,15494,11991,808,2695,0,0,0,0,67
+NIH,pooled band,Men,Pleural effusion,15792,855,59,58,738,14937,10148,1986,2803,0,0,0,0,171
+NIH,pooled band,Men,Atelectasis,15792,1151,87,281,783,14641,6909,4699,3033,0,0,0,0,221
+NIH,pooled band,Men,Pneumothorax,15792,182,10,31,141,15610,1274,11035,3301,0,0,0,0,20
+NIH,pooled band,18-39,Cardiomegaly,9072,173,9,12,152,8899,7091,393,1415,0,0,0,0,31
+NIH,pooled band,18-39,Pleural effusion,9072,351,34,20,297,8721,6625,954,1142,0,0,0,0,68
+NIH,pooled band,18-39,Atelectasis,9072,325,26,88,211,8747,5506,2119,1122,0,0,0,0,67
+NIH,pooled band,18-39,Pneumothorax,9072,116,9,34,73,8956,1031,6524,1401,0,0,0,0,24
+NIH,pooled band,40-64,Cardiomegaly,16296,381,35,11,335,15915,12006,872,3037,0,0,0,0,84
+NIH,pooled band,40-64,Pleural effusion,16296,1020,81,65,874,15276,9968,2252,3056,0,0,0,0,213
+NIH,pooled band,40-64,Atelectasis,16296,1179,101,297,781,15117,7295,4802,3020,0,0,0,0,240
+NIH,pooled band,40-64,Pneumothorax,16296,247,11,89,147,16049,2296,10610,3143,0,0,0,0,51
+NIH,pooled band,65+,Cardiomegaly,3956,156,6,8,142,3800,2490,225,1085,0,0,0,0,25
+NIH,pooled band,65+,Pleural effusion,3956,334,24,13,297,3622,1750,731,1141,0,0,0,0,59
+NIH,pooled band,65+,Atelectasis,3956,417,27,110,280,3539,939,1444,1156,0,0,0,0,77
+NIH,pooled band,65+,Pneumothorax,3956,70,5,13,52,3886,507,2327,1052,0,0,0,0,11
+NIH,worst-group band,All,Cardiomegaly,29324,710,24,145,541,28614,18300,7155,3159,0,0,0,0,140
+NIH,worst-group band,All,Pleural effusion,29324,1705,54,325,1326,27619,10169,14477,2973,0,0,0,0,340
+NIH,worst-group band,All,Atelectasis,29324,1921,63,975,883,27403,7732,16706,2965,0,0,0,0,384
+NIH,worst-group band,All,Pneumothorax,29324,433,17,153,263,28891,1869,22005,5017,0,0,0,0,86
+NIH,worst-group band,Women,Cardiomegaly,13532,412,14,75,323,13120,8180,3284,1656,0,0,0,0,73
+NIH,worst-group band,Women,Pleural effusion,13532,850,34,151,665,12682,4445,6890,1347,0,0,0,0,169
+NIH,worst-group band,Women,Atelectasis,13532,770,31,409,330,12762,4213,7295,1254,0,0,0,0,163
+NIH,worst-group band,Women,Pneumothorax,13532,251,10,118,123,13281,1353,9871,2057,0,0,0,0,66
+NIH,worst-group band,Men,Cardiomegaly,15792,298,10,70,218,15494,10120,3871,1503,0,0,0,0,67
+NIH,worst-group band,Men,Pleural effusion,15792,855,20,174,661,14937,5724,7587,1626,0,0,0,0,171
+NIH,worst-group band,Men,Atelectasis,15792,1151,32,566,553,14641,3519,9411,1711,0,0,0,0,221
+NIH,worst-group band,Men,Pneumothorax,15792,182,7,35,140,15610,516,12134,2960,0,0,0,0,20
+NIH,worst-group band,18-39,Cardiomegaly,9072,173,4,31,138,8899,6077,2056,766,0,0,0,0,31
+NIH,worst-group band,18-39,Pleural effusion,9072,351,17,60,274,8721,3961,4132,628,0,0,0,0,68
+NIH,worst-group band,18-39,Atelectasis,9072,325,15,162,148,8747,3435,4673,639,0,0,0,0,67
+NIH,worst-group band,18-39,Pneumothorax,9072,116,5,39,72,8956,472,7240,1244,0,0,0,0,24
+NIH,worst-group band,40-64,Cardiomegaly,16296,381,18,86,277,15915,10276,3931,1708,0,0,0,0,84
+NIH,worst-group band,40-64,Pleural effusion,16296,1020,29,210,781,15276,5522,8055,1699,0,0,0,0,213
+NIH,worst-group band,40-64,Atelectasis,16296,1179,42,600,537,15117,3928,9497,1692,0,0,0,0,240
+NIH,worst-group band,40-64,Pneumothorax,16296,247,8,98,141,16049,1127,12102,2820,0,0,0,0,51
+NIH,worst-group band,65+,Cardiomegaly,3956,156,2,28,126,3800,1947,1168,685,0,0,0,0,25
+NIH,worst-group band,65+,Pleural effusion,3956,334,8,55,271,3622,686,2290,646,0,0,0,0,59
+NIH,worst-group band,65+,Atelectasis,3956,417,6,213,198,3539,369,2536,634,0,0,0,0,77
+NIH,worst-group band,65+,Pneumothorax,3956,70,4,16,50,3886,270,2663,953,0,0,0,0,11
+NIH,"usual, referrals as pooled",All,Cardiomegaly,29324,710,115,64,531,28614,24089,1459,3066,0,0,0,0,140
+NIH,"usual, referrals as pooled",All,Pleural effusion,29324,1705,210,233,1262,27619,21270,3838,2511,0,0,0,0,340
+NIH,"usual, referrals as pooled",All,Atelectasis,29324,1921,163,521,1237,27403,13970,8339,5094,0,0,0,0,384
+NIH,"usual, referrals as pooled",All,Pneumothorax,29324,433,19,127,287,28891,2646,19484,6761,0,0,0,0,86
+NIH,"usual, referrals as pooled",Women,Cardiomegaly,13532,412,59,37,316,13120,10776,737,1607,0,0,0,0,73
+NIH,"usual, referrals as pooled",Women,Pleural effusion,13532,850,106,109,635,12682,9631,1926,1125,0,0,0,0,169
+NIH,"usual, referrals as pooled",Women,Atelectasis,13532,770,73,221,476,12762,6939,3648,2175,0,0,0,0,163
+NIH,"usual, referrals as pooled",Women,Pneumothorax,13532,251,10,97,144,13281,1832,8728,2721,0,0,0,0,66
+NIH,"usual, referrals as pooled",Men,Cardiomegaly,15792,298,56,27,215,15494,13313,722,1459,0,0,0,0,67
+NIH,"usual, referrals as pooled",Men,Pleural effusion,15792,855,104,124,627,14937,11639,1912,1386,0,0,0,0,171
+NIH,"usual, referrals as pooled",Men,Atelectasis,15792,1151,90,300,761,14641,7031,4691,2919,0,0,0,0,221
+NIH,"usual, referrals as pooled",Men,Pneumothorax,15792,182,9,30,143,15610,814,10756,4040,0,0,0,0,20
+NIH,"usual, referrals as pooled",18-39,Cardiomegaly,9072,173,27,12,134,8899,7757,399,743,0,0,0,0,31
+NIH,"usual, referrals as pooled",18-39,Pleural effusion,9072,351,46,45,260,8721,7334,859,528,0,0,0,0,68
+NIH,"usual, referrals as pooled",18-39,Atelectasis,9072,325,29,92,204,8747,5583,2079,1085,0,0,0,0,67
+NIH,"usual, referrals as pooled",18-39,Pneumothorax,9072,116,7,33,76,8956,694,6558,1704,0,0,0,0,24
+NIH,"usual, referrals as pooled",40-64,Cardiomegaly,16296,381,67,42,272,15915,13465,794,1656,0,0,0,0,84
+NIH,"usual, referrals as pooled",40-64,Pleural effusion,16296,1020,129,147,744,15276,11663,2183,1430,0,0,0,0,213
+NIH,"usual, referrals as pooled",40-64,Atelectasis,16296,1179,107,317,755,15117,7424,4788,2905,0,0,0,0,240
+NIH,"usual, referrals as pooled",40-64,Pneumothorax,16296,247,8,82,157,16049,1582,10672,3795,0,0,0,0,51
+NIH,"usual, referrals as pooled",65+,Cardiomegaly,3956,156,21,10,125,3800,2867,266,667,0,0,0,0,25
+NIH,"usual, referrals as pooled",65+,Pleural effusion,3956,334,35,41,258,3622,2273,796,553,0,0,0,0,59
+NIH,"usual, referrals as pooled",65+,Atelectasis,3956,417,27,112,278,3539,963,1472,1104,0,0,0,0,77
+NIH,"usual, referrals as pooled",65+,Pneumothorax,3956,70,4,12,54,3886,370,2254,1262,0,0,0,0,11
+NIH,"usual, false alarms as pooled",All,Cardiomegaly,29324,710,140,0,570,28614,24935,0,3679,0,0,0,0,140
+NIH,"usual, false alarms as pooled",All,Pleural effusion,29324,1705,340,0,1365,27619,24139,0,3480,0,0,0,0,340
+NIH,"usual, false alarms as pooled",All,Atelectasis,29324,1921,170,479,1272,27403,14383,7722,5298,0,0,0,0,384
+NIH,"usual, false alarms as pooled",All,Pneumothorax,29324,433,9,152,272,28891,892,22403,5596,0,0,0,0,86
+NIH,"usual, false alarms as pooled",Women,Cardiomegaly,13532,412,73,0,339,13120,11195,0,1925,0,0,0,0,73
+NIH,"usual, false alarms as pooled",Women,Pleural effusion,13532,850,169,0,681,12682,11090,0,1592,0,0,0,0,169
+NIH,"usual, false alarms as pooled",Women,Atelectasis,13532,770,76,205,489,12762,7114,3383,2265,0,0,0,0,163
+NIH,"usual, false alarms as pooled",Women,Pneumothorax,13532,251,5,115,131,13281,682,10304,2295,0,0,0,0,66
+NIH,"usual, false alarms as pooled",Men,Cardiomegaly,15792,298,67,0,231,15494,13740,0,1754,0,0,0,0,67
+NIH,"usual, false alarms as pooled",Men,Pleural effusion,15792,855,171,0,684,14937,13049,0,1888,0,0,0,0,171
+NIH,"usual, false alarms as pooled",Men,Atelectasis,15792,1151,94,274,783,14641,7269,4339,3033,0,0,0,0,221
+NIH,"usual, false alarms as pooled",Men,Pneumothorax,15792,182,4,37,141,15610,210,12099,3301,0,0,0,0,20
+NIH,"usual, false alarms as pooled",18-39,Cardiomegaly,9072,173,31,0,142,8899,7992,0,907,0,0,0,0,31
+NIH,"usual, false alarms as pooled",18-39,Pleural effusion,9072,351,68,0,283,8721,7978,0,743,0,0,0,0,68
+NIH,"usual, false alarms as pooled",18-39,Atelectasis,9072,325,31,83,211,8747,5724,1901,1122,0,0,0,0,67
+NIH,"usual, false alarms as pooled",18-39,Pneumothorax,9072,116,4,39,73,8956,203,7352,1401,0,0,0,0,24
+NIH,"usual, false alarms as pooled",40-64,Cardiomegaly,16296,381,84,0,297,15915,13922,0,1993,0,0,0,0,84
+NIH,"usual, false alarms as pooled",40-64,Pleural effusion,16296,1020,213,0,807,15276,13287,0,1989,0,0,0,0,213
+NIH,"usual, false alarms as pooled",40-64,Atelectasis,16296,1179,112,286,781,15117,7649,4448,3020,0,0,0,0,240
+NIH,"usual, false alarms as pooled",40-64,Pneumothorax,16296,247,3,97,147,16049,545,12361,3143,0,0,0,0,51
+NIH,"usual, false alarms as pooled",65+,Cardiomegaly,3956,156,25,0,131,3800,3021,0,779,0,0,0,0,25
+NIH,"usual, false alarms as pooled",65+,Pleural effusion,3956,334,59,0,275,3622,2874,0,748,0,0,0,0,59
+NIH,"usual, false alarms as pooled",65+,Atelectasis,3956,417,27,110,280,3539,1010,1373,1156,0,0,0,0,77
+NIH,"usual, false alarms as pooled",65+,Pneumothorax,3956,70,2,16,52,3886,144,2690,1052,0,0,0,0,11
+NIH,"usual, referrals as band",All,Cardiomegaly,29324,710,33,246,431,28614,20086,7003,1525,0,0,0,0,140
+NIH,"usual, referrals as band",All,Pleural effusion,29324,1705,57,448,1200,27619,11211,14347,2061,0,0,0,0,340
+NIH,"usual, referrals as band",All,Atelectasis,29324,1921,63,986,872,27403,7724,16704,2975,0,0,0,0,384
+NIH,"usual, referrals as band",All,Pneumothorax,29324,433,12,144,277,28891,1101,22038,5752,0,0,0,0,86
+NIH,"usual, referrals as band",Women,Cardiomegaly,13532,412,16,137,259,13120,8902,3421,797,0,0,0,0,73
+NIH,"usual, referrals as band",Women,Pleural effusion,13532,850,34,213,603,12682,4907,6850,925,0,0,0,0,169
+NIH,"usual, referrals as band",Women,Atelectasis,13532,770,31,421,318,12762,4208,7294,1260,0,0,0,0,163
+NIH,"usual, referrals as band",Women,Pneumothorax,13532,251,8,107,136,13281,826,10109,2346,0,0,0,0,66
+NIH,"usual, referrals as band",Men,Cardiomegaly,15792,298,17,109,172,15494,11184,3582,728,0,0,0,0,67
+NIH,"usual, referrals as band",Men,Pleural effusion,15792,855,23,235,597,14937,6304,7497,1136,0,0,0,0,171
+NIH,"usual, referrals as band",Men,Atelectasis,15792,1151,32,565,554,14641,3516,9410,1715,0,0,0,0,221
+NIH,"usual, referrals as band",Men,Pneumothorax,15792,182,4,37,141,15610,275,11929,3406,0,0,0,0,20
+NIH,"usual, referrals as band",18-39,Cardiomegaly,9072,173,6,63,104,8899,6649,1885,365,0,0,0,0,31
+NIH,"usual, referrals as band",18-39,Pleural effusion,9072,351,17,88,246,8721,4352,3947,422,0,0,0,0,68
+NIH,"usual, referrals as band",18-39,Atelectasis,9072,325,16,163,146,8747,3434,4662,651,0,0,0,0,67
+NIH,"usual, referrals as band",18-39,Pneumothorax,9072,116,5,35,76,8956,260,7254,1442,0,0,0,0,24
+NIH,"usual, referrals as band",40-64,Cardiomegaly,16296,381,24,138,219,15915,11213,3897,805,0,0,0,0,84
+NIH,"usual, referrals as band",40-64,Pleural effusion,16296,1020,31,279,710,15276,6081,8018,1177,0,0,0,0,213
+NIH,"usual, referrals as band",40-64,Atelectasis,16296,1179,41,610,528,15117,3922,9497,1698,0,0,0,0,240
+NIH,"usual, referrals as band",40-64,Pneumothorax,16296,247,5,93,149,16049,671,12153,3225,0,0,0,0,51
+NIH,"usual, referrals as band",65+,Cardiomegaly,3956,156,3,45,108,3800,2224,1221,355,0,0,0,0,25
+NIH,"usual, referrals as band",65+,Pleural effusion,3956,334,9,81,244,3622,778,2382,462,0,0,0,0,59
+NIH,"usual, referrals as band",65+,Atelectasis,3956,417,6,213,198,3539,368,2545,626,0,0,0,0,77
+NIH,"usual, referrals as band",65+,Pneumothorax,3956,70,2,16,52,3886,170,2631,1085,0,0,0,0,11
+NIH,"usual, false alarms as band",All,Cardiomegaly,29324,710,118,51,541,28614,24247,1208,3159,0,0,0,0,140
+NIH,"usual, false alarms as band",All,Pleural effusion,29324,1705,287,92,1326,27619,23338,1308,2973,0,0,0,0,340
+NIH,"usual, false alarms as band",All,Atelectasis,29324,1921,63,975,883,27403,7743,16695,2965,0,0,0,0,384
+NIH,"usual, false alarms as band",All,Pneumothorax,29324,433,3,167,263,28891,377,23497,5017,0,0,0,0,86
+NIH,"usual, false alarms as band",Women,Cardiomegaly,13532,412,60,29,323,13120,10860,604,1656,0,0,0,0,73
+NIH,"usual, false alarms as band",Women,Pleural effusion,13532,850,143,42,665,12682,10687,648,1347,0,0,0,0,169
+NIH,"usual, false alarms as band",Women,Atelectasis,13532,770,31,409,330,12762,4212,7296,1254,0,0,0,0,163
+NIH,"usual, false alarms as band",Women,Pneumothorax,13532,251,2,126,123,13281,296,10928,2057,0,0,0,0,66
+NIH,"usual, false alarms as band",Men,Cardiomegaly,15792,298,58,22,218,15494,13387,604,1503,0,0,0,0,67
+NIH,"usual, false alarms as band",Men,Pleural effusion,15792,855,144,50,661,14937,12651,660,1626,0,0,0,0,171
+NIH,"usual, false alarms as band",Men,Atelectasis,15792,1151,32,566,553,14641,3531,9399,1711,0,0,0,0,221
+NIH,"usual, false alarms as band",Men,Pneumothorax,15792,182,1,41,140,15610,81,12569,2960,0,0,0,0,20
+NIH,"usual, false alarms as band",18-39,Cardiomegaly,9072,173,29,6,138,8899,7803,330,766,0,0,0,0,31
+NIH,"usual, false alarms as band",18-39,Pleural effusion,9072,351,60,17,274,8721,7802,291,628,0,0,0,0,68
+NIH,"usual, false alarms as band",18-39,Atelectasis,9072,325,16,161,148,8747,3431,4677,639,0,0,0,0,67
+NIH,"usual, false alarms as band",18-39,Pneumothorax,9072,116,1,43,72,8956,78,7634,1244,0,0,0,0,24
+NIH,"usual, false alarms as band",40-64,Cardiomegaly,16296,381,68,36,277,15915,13546,661,1708,0,0,0,0,84
+NIH,"usual, false alarms as band",40-64,Pleural effusion,16296,1020,176,63,781,15276,12830,747,1699,0,0,0,0,213
+NIH,"usual, false alarms as band",40-64,Atelectasis,16296,1179,41,601,537,15117,3944,9481,1692,0,0,0,0,240
+NIH,"usual, false alarms as band",40-64,Pneumothorax,16296,247,1,105,141,16049,233,12996,2820,0,0,0,0,51
+NIH,"usual, false alarms as band",65+,Cardiomegaly,3956,156,21,9,126,3800,2898,217,685,0,0,0,0,25
+NIH,"usual, false alarms as band",65+,Pleural effusion,3956,334,51,12,271,3622,2706,270,646,0,0,0,0,59
+NIH,"usual, false alarms as band",65+,Atelectasis,3956,417,6,213,198,3539,368,2537,634,0,0,0,0,77
+NIH,"usual, false alarms as band",65+,Pneumothorax,3956,70,1,19,50,3886,66,2867,953,0,0,0,0,11
+NIH,"usual, exactly as many as band",All,Cardiomegaly,29324,710,33,246,431,28614,20040,7054,1520,0,0,0,0,140
+NIH,"usual, exactly as many as band",All,Pleural effusion,29324,1705,57,448,1200,27619,11204,14354,2061,0,0,0,0,340
+NIH,"usual, exactly as many as band",All,Atelectasis,29324,1921,63,986,872,27403,7730,16695,2978,0,0,0,0,384
+NIH,"usual, exactly as many as band",All,Pneumothorax,29324,433,12,144,277,28891,1114,22014,5763,0,0,0,0,86
+NIH,"usual, exactly as many as band",Women,Cardiomegaly,13532,412,16,137,259,13120,8882,3441,797,0,0,0,0,73
+NIH,"usual, exactly as many as band",Women,Pleural effusion,13532,850,34,214,602,12682,4902,6855,925,0,0,0,0,169
+NIH,"usual, exactly as many as band",Women,Atelectasis,13532,770,31,421,318,12762,4213,7286,1263,0,0,0,0,163
+NIH,"usual, exactly as many as band",Women,Pneumothorax,13532,251,8,107,136,13281,833,10097,2351,0,0,0,0,66
+NIH,"usual, exactly as many as band",Men,Cardiomegaly,15792,298,17,109,172,15494,11158,3613,723,0,0,0,0,67
+NIH,"usual, exactly as many as band",Men,Pleural effusion,15792,855,23,234,598,14937,6302,7499,1136,0,0,0,0,171
+NIH,"usual, exactly as many as band",Men,Atelectasis,15792,1151,32,565,554,14641,3517,9409,1715,0,0,0,0,221
+NIH,"usual, exactly as many as band",Men,Pneumothorax,15792,182,4,37,141,15610,281,11917,3412,0,0,0,0,20
+NIH,"usual, exactly as many as band",18-39,Cardiomegaly,9072,173,6,63,104,8899,6631,1905,363,0,0,0,0,31
+NIH,"usual, exactly as many as band",18-39,Pleural effusion,9072,351,17,88,246,8721,4341,3958,422,0,0,0,0,68
+NIH,"usual, exactly as many as band",18-39,Atelectasis,9072,325,16,163,146,8747,3438,4657,652,0,0,0,0,67
+NIH,"usual, exactly as many as band",18-39,Pneumothorax,9072,116,5,35,76,8956,264,7247,1445,0,0,0,0,24
+NIH,"usual, exactly as many as band",40-64,Cardiomegaly,16296,381,24,138,219,15915,11189,3922,804,0,0,0,0,84
+NIH,"usual, exactly as many as band",40-64,Pleural effusion,16296,1020,31,279,710,15276,6084,8015,1177,0,0,0,0,213
+NIH,"usual, exactly as many as band",40-64,Atelectasis,16296,1179,41,610,528,15117,3924,9493,1700,0,0,0,0,240
+NIH,"usual, exactly as many as band",40-64,Pneumothorax,16296,247,5,93,149,16049,679,12139,3231,0,0,0,0,51
+NIH,"usual, exactly as many as band",65+,Cardiomegaly,3956,156,3,45,108,3800,2220,1227,353,0,0,0,0,25
+NIH,"usual, exactly as many as band",65+,Pleural effusion,3956,334,9,81,244,3622,779,2381,462,0,0,0,0,59
+NIH,"usual, exactly as many as band",65+,Atelectasis,3956,417,6,213,198,3539,368,2545,626,0,0,0,0,77
+NIH,"usual, exactly as many as band",65+,Pneumothorax,3956,70,2,16,52,3886,171,2628,1087,0,0,0,0,11
+RSNA,no abstention,All,Lung opacity,11661,1420,282,0,1138,10241,8512,0,1729,0,0,0,0,282
+RSNA,no abstention,Women,Lung opacity,5269,591,104,0,487,4678,3890,0,788,0,0,0,0,104
+RSNA,no abstention,Men,Lung opacity,6392,829,178,0,651,5563,4622,0,941,0,0,0,0,178
+RSNA,no abstention,18-39,Lung opacity,3235,390,68,0,322,2845,2443,0,402,0,0,0,0,68
+RSNA,no abstention,40-64,Lung opacity,6649,777,153,0,624,5872,4856,0,1016,0,0,0,0,153
+RSNA,no abstention,65+,Lung opacity,1777,253,61,0,192,1524,1213,0,311,0,0,0,0,61
+RSNA,"usual, 20%",All,Lung opacity,11661,1420,164,468,788,10241,7689,1865,687,0,0,0,0,282
+RSNA,"usual, 20%",Women,Lung opacity,5269,591,60,192,339,4678,3502,854,322,0,0,0,0,104
+RSNA,"usual, 20%",Men,Lung opacity,6392,829,104,276,449,5563,4187,1011,365,0,0,0,0,178
+RSNA,"usual, 20%",18-39,Lung opacity,3235,390,41,120,229,2845,2268,406,171,0,0,0,0,68
+RSNA,"usual, 20%",40-64,Lung opacity,6649,777,91,258,428,5872,4357,1108,407,0,0,0,0,153
+RSNA,"usual, 20%",65+,Lung opacity,1777,253,32,90,131,1524,1064,351,109,0,0,0,0,61
+RSNA,"usual, 30%",All,Lung opacity,11661,1420,124,848,448,10241,7383,2642,216,0,0,0,0,282
+RSNA,"usual, 30%",Women,Lung opacity,5269,591,44,361,186,4678,3366,1220,92,0,0,0,0,104
+RSNA,"usual, 30%",Men,Lung opacity,6392,829,80,487,262,5563,4017,1422,124,0,0,0,0,178
+RSNA,"usual, 30%",18-39,Lung opacity,3235,390,28,223,139,2845,2206,576,63,0,0,0,0,68
+RSNA,"usual, 30%",40-64,Lung opacity,6649,777,71,471,235,5872,4164,1581,127,0,0,0,0,153
+RSNA,"usual, 30%",65+,Lung opacity,1777,253,25,154,74,1524,1013,485,26,0,0,0,0,61
+RSNA,pooled band,All,Lung opacity,11661,1420,117,117,1186,10241,7320,963,1958,0,0,0,0,282
+RSNA,pooled band,Women,Lung opacity,5269,591,42,40,509,4678,3332,456,890,0,0,0,0,104
+RSNA,pooled band,Men,Lung opacity,6392,829,75,77,677,5563,3988,507,1068,0,0,0,0,178
+RSNA,pooled band,18-39,Lung opacity,3235,390,25,32,333,2845,2194,201,450,0,0,0,0,68
+RSNA,pooled band,40-64,Lung opacity,6649,777,68,56,653,5872,4122,597,1153,0,0,0,0,153
+RSNA,pooled band,65+,Lung opacity,1777,253,24,29,200,1524,1004,165,355,0,0,0,0,61
+RSNA,worst-group band,All,Lung opacity,11661,1420,58,290,1072,10241,6223,2533,1485,0,0,0,0,282
+RSNA,worst-group band,Women,Lung opacity,5269,591,21,106,464,4678,2858,1155,665,0,0,0,0,104
+RSNA,worst-group band,Men,Lung opacity,6392,829,37,184,608,5563,3365,1378,820,0,0,0,0,178
+RSNA,worst-group band,18-39,Lung opacity,3235,390,13,74,303,2845,1940,556,349,0,0,0,0,68
+RSNA,worst-group band,40-64,Lung opacity,6649,777,33,157,587,5872,3519,1481,872,0,0,0,0,153
+RSNA,worst-group band,65+,Lung opacity,1777,253,12,59,182,1524,764,496,264,0,0,0,0,61
+RSNA,"usual, referrals as pooled",All,Lung opacity,11661,1420,211,204,1005,10241,8090,877,1274,0,0,0,0,282
+RSNA,"usual, referrals as pooled",Women,Lung opacity,5269,591,73,85,433,4678,3702,396,580,0,0,0,0,104
+RSNA,"usual, referrals as pooled",Men,Lung opacity,6392,829,138,119,572,5563,4388,481,694,0,0,0,0,178
+RSNA,"usual, referrals as pooled",18-39,Lung opacity,3235,390,53,50,287,2845,2356,191,298,0,0,0,0,68
+RSNA,"usual, referrals as pooled",40-64,Lung opacity,6649,777,112,116,549,5872,4601,521,750,0,0,0,0,153
+RSNA,"usual, referrals as pooled",65+,Lung opacity,1777,253,46,38,169,1524,1133,165,226,0,0,0,0,61
+RSNA,"usual, false alarms as pooled",All,Lung opacity,11661,1420,282,0,1138,10241,8512,0,1729,0,0,0,0,282
+RSNA,"usual, false alarms as pooled",Women,Lung opacity,5269,591,104,0,487,4678,3890,0,788,0,0,0,0,104
+RSNA,"usual, false alarms as pooled",Men,Lung opacity,6392,829,178,0,651,5563,4622,0,941,0,0,0,0,178
+RSNA,"usual, false alarms as pooled",18-39,Lung opacity,3235,390,68,0,322,2845,2443,0,402,0,0,0,0,68
+RSNA,"usual, false alarms as pooled",40-64,Lung opacity,6649,777,153,0,624,5872,4856,0,1016,0,0,0,0,153
+RSNA,"usual, false alarms as pooled",65+,Lung opacity,1777,253,61,0,192,1524,1213,0,311,0,0,0,0,61
+RSNA,"usual, referrals as band",All,Lung opacity,11661,1420,150,599,671,10241,7572,2205,464,0,0,0,0,282
+RSNA,"usual, referrals as band",Women,Lung opacity,5269,591,54,255,282,4678,3454,1026,198,0,0,0,0,104
+RSNA,"usual, referrals as band",Men,Lung opacity,6392,829,96,344,389,5563,4118,1179,266,0,0,0,0,178
+RSNA,"usual, referrals as band",18-39,Lung opacity,3235,390,37,155,198,2845,2245,477,123,0,0,0,0,68
+RSNA,"usual, referrals as band",40-64,Lung opacity,6649,777,82,330,365,5872,4283,1319,270,0,0,0,0,153
+RSNA,"usual, referrals as band",65+,Lung opacity,1777,253,31,114,108,1524,1044,409,71,0,0,0,0,61
+RSNA,"usual, false alarms as band",All,Lung opacity,11661,1420,234,114,1072,10241,8265,491,1485,0,0,0,0,282
+RSNA,"usual, false alarms as band",Women,Lung opacity,5269,591,80,47,464,4678,3780,233,665,0,0,0,0,104
+RSNA,"usual, false alarms as band",Men,Lung opacity,6392,829,154,67,608,5563,4485,258,820,0,0,0,0,178
+RSNA,"usual, false alarms as band",18-39,Lung opacity,3235,390,60,27,303,2845,2391,105,349,0,0,0,0,68
+RSNA,"usual, false alarms as band",40-64,Lung opacity,6649,777,122,68,587,5872,4711,289,872,0,0,0,0,153
+RSNA,"usual, false alarms as band",65+,Lung opacity,1777,253,52,19,182,1524,1163,97,264,0,0,0,0,61
+RSNA,"usual, exactly as many as band",All,Lung opacity,11661,1420,147,611,662,10241,7563,2212,466,0,0,0,0,282
+RSNA,"usual, exactly as many as band",Women,Lung opacity,5269,591,53,259,279,4678,3449,1030,199,0,0,0,0,104
+RSNA,"usual, exactly as many as band",Men,Lung opacity,6392,829,94,352,383,5563,4114,1182,267,0,0,0,0,178
+RSNA,"usual, exactly as many as band",18-39,Lung opacity,3235,390,35,166,189,2845,2244,476,125,0,0,0,0,68
+RSNA,"usual, exactly as many as band",40-64,Lung opacity,6649,777,82,331,364,5872,4275,1327,270,0,0,0,0,153
+RSNA,"usual, exactly as many as band",65+,Lung opacity,1777,253,30,114,109,1524,1044,409,71,0,0,0,0,61
+TAIX-Ray local,no abstention,All,Cardiomegaly,9438,4175,833,0,3342,3766,2756,0,1010,1497,671,0,826,833
+TAIX-Ray local,no abstention,All,Pleural effusion,9438,4602,926,0,3676,3503,2907,0,596,1333,687,0,646,926
+TAIX-Ray local,no abstention,Women,Cardiomegaly,3432,1411,262,0,1149,1491,1031,0,460,530,218,0,312,262
+TAIX-Ray local,no abstention,Women,Pleural effusion,3432,1756,405,0,1351,1167,988,0,179,509,276,0,233,405
+TAIX-Ray local,no abstention,Men,Cardiomegaly,6006,2764,571,0,2193,2275,1725,0,550,967,453,0,514,571
+TAIX-Ray local,no abstention,Men,Pleural effusion,6006,2846,521,0,2325,2336,1919,0,417,824,411,0,413,521
+TAIX-Ray local,no abstention,18-39,Cardiomegaly,458,119,31,0,88,265,210,0,55,74,41,0,33,31
+TAIX-Ray local,no abstention,18-39,Pleural effusion,458,191,46,0,145,217,193,0,24,50,26,0,24,46
+TAIX-Ray local,no abstention,40-64,Cardiomegaly,3252,1286,317,0,969,1467,1159,0,308,499,233,0,266,317
+TAIX-Ray local,no abstention,40-64,Pleural effusion,3252,1463,318,0,1145,1359,1140,0,219,430,225,0,205,318
+TAIX-Ray local,no abstention,65+,Cardiomegaly,5728,2770,485,0,2285,2034,1387,0,647,924,397,0,527,485
+TAIX-Ray local,no abstention,65+,Pleural effusion,5728,2948,562,0,2386,1927,1574,0,353,853,436,0,417,562
+TAIX-Ray local,"usual, 20%",All,Cardiomegaly,9438,4175,556,762,2857,3766,2405,721,640,1497,522,412,563,833
+TAIX-Ray local,"usual, 20%",All,Pleural effusion,9438,4602,566,819,3217,3503,2515,643,345,1333,470,430,433,926
+TAIX-Ray local,"usual, 20%",Women,Cardiomegaly,3432,1411,163,254,994,1491,901,294,296,530,161,142,227,262
+TAIX-Ray local,"usual, 20%",Women,Pleural effusion,3432,1756,261,309,1186,1167,868,204,95,509,195,158,156,405
+TAIX-Ray local,"usual, 20%",Men,Cardiomegaly,6006,2764,393,508,1863,2275,1504,427,344,967,361,270,336,571
+TAIX-Ray local,"usual, 20%",Men,Pleural effusion,6006,2846,305,510,2031,2336,1647,439,250,824,275,272,277,521
+TAIX-Ray local,"usual, 20%",18-39,Cardiomegaly,458,119,17,27,75,265,194,45,26,74,34,18,22,31
+TAIX-Ray local,"usual, 20%",18-39,Pleural effusion,458,191,28,36,127,217,169,37,11,50,12,21,17,46
+TAIX-Ray local,"usual, 20%",40-64,Cardiomegaly,3252,1286,220,261,805,1467,1051,236,180,499,190,129,180,317
+TAIX-Ray local,"usual, 20%",40-64,Pleural effusion,3252,1463,197,259,1007,1359,998,239,122,430,160,145,125,318
+TAIX-Ray local,"usual, 20%",65+,Cardiomegaly,5728,2770,319,474,1977,2034,1160,440,434,924,298,265,361,485
+TAIX-Ray local,"usual, 20%",65+,Pleural effusion,5728,2948,341,524,2083,1927,1348,367,212,853,298,264,291,562
+TAIX-Ray local,"usual, 30%",All,Cardiomegaly,9438,4175,452,1200,2523,3766,2287,1002,477,1497,455,612,430,833
+TAIX-Ray local,"usual, 30%",All,Pleural effusion,9438,4602,430,1245,2927,3503,2262,974,267,1333,378,613,342,926
+TAIX-Ray local,"usual, 30%",Women,Cardiomegaly,3432,1411,138,382,891,1491,851,417,223,530,141,216,173,262
+TAIX-Ray local,"usual, 30%",Women,Pleural effusion,3432,1756,198,469,1089,1167,789,307,71,509,158,231,120,405
+TAIX-Ray local,"usual, 30%",Men,Cardiomegaly,6006,2764,314,818,1632,2275,1436,585,254,967,314,396,257,571
+TAIX-Ray local,"usual, 30%",Men,Pleural effusion,6006,2846,232,776,1838,2336,1473,667,196,824,220,382,222,521
+TAIX-Ray local,"usual, 30%",18-39,Cardiomegaly,458,119,14,40,65,265,191,60,14,74,30,29,15,31
+TAIX-Ray local,"usual, 30%",18-39,Pleural effusion,458,191,24,51,116,217,155,53,9,50,11,28,11,46
+TAIX-Ray local,"usual, 30%",40-64,Cardiomegaly,3252,1286,186,410,690,1467,1010,329,128,499,169,190,140,317
+TAIX-Ray local,"usual, 30%",40-64,Pleural effusion,3252,1463,155,406,902,1359,902,358,99,430,129,202,99,318
+TAIX-Ray local,"usual, 30%",65+,Cardiomegaly,5728,2770,252,750,1768,2034,1086,613,335,924,256,393,275,485
+TAIX-Ray local,"usual, 30%",65+,Pleural effusion,5728,2948,251,788,1909,1927,1205,563,159,853,238,383,232,562
+TAIX-Ray local,pooled band,All,Cardiomegaly,9438,4175,367,864,2944,3766,2090,986,690,1497,380,523,594,833
+TAIX-Ray local,pooled band,All,Pleural effusion,9438,4602,407,440,3755,3503,2227,639,637,1333,364,293,676,926
+TAIX-Ray local,pooled band,Women,Cardiomegaly,3432,1411,119,266,1026,1491,779,392,320,530,120,172,238,262
+TAIX-Ray local,pooled band,Women,Pleural effusion,3432,1756,190,189,1377,1167,778,199,190,509,150,115,244,405
+TAIX-Ray local,pooled band,Men,Cardiomegaly,6006,2764,248,598,1918,2275,1311,594,370,967,260,351,356,571
+TAIX-Ray local,pooled band,Men,Pleural effusion,6006,2846,217,251,2378,2336,1449,440,447,824,214,178,432,521
+TAIX-Ray local,pooled band,18-39,Cardiomegaly,458,119,10,31,78,265,175,60,30,74,28,23,23,31
+TAIX-Ray local,pooled band,18-39,Pleural effusion,458,191,24,19,148,217,154,36,27,50,10,16,24,46
+TAIX-Ray local,pooled band,40-64,Cardiomegaly,3252,1286,156,295,835,1467,937,331,199,499,144,162,193,317
+TAIX-Ray local,pooled band,40-64,Pleural effusion,3252,1463,145,151,1167,1359,889,235,235,430,128,85,217,318
+TAIX-Ray local,pooled band,65+,Cardiomegaly,5728,2770,201,538,2031,2034,978,595,461,924,208,338,378,485
+TAIX-Ray local,pooled band,65+,Pleural effusion,5728,2948,238,270,2440,1927,1184,368,375,853,226,192,435,562
+TAIX-Ray local,worst-group band,All,Cardiomegaly,9438,4175,177,1412,2586,3766,1520,1742,504,1497,195,838,464,833
+TAIX-Ray local,worst-group band,All,Pleural effusion,9438,4602,118,866,3618,3503,1259,1701,543,1333,138,578,617,926
+TAIX-Ray local,worst-group band,Women,Cardiomegaly,3432,1411,57,448,906,1491,572,680,239,530,57,285,188,262
+TAIX-Ray local,worst-group band,Women,Pleural effusion,3432,1756,61,365,1330,1167,455,551,161,509,64,220,225,405
+TAIX-Ray local,worst-group band,Men,Cardiomegaly,6006,2764,120,964,1680,2275,948,1062,265,967,138,553,276,571
+TAIX-Ray local,worst-group band,Men,Pleural effusion,6006,2846,57,501,2288,2336,804,1150,382,824,74,358,392,521
+TAIX-Ray local,worst-group band,18-39,Cardiomegaly,458,119,4,47,68,265,135,113,17,74,10,48,16,31
+TAIX-Ray local,worst-group band,18-39,Pleural effusion,458,191,8,38,145,217,89,106,22,50,7,19,24,46
+TAIX-Ray local,worst-group band,40-64,Cardiomegaly,3252,1286,72,506,708,1467,704,627,136,499,85,262,152,317
+TAIX-Ray local,worst-group band,40-64,Pleural effusion,3252,1463,47,295,1121,1359,536,627,196,430,55,184,191,318
+TAIX-Ray local,worst-group band,65+,Cardiomegaly,5728,2770,101,859,1810,2034,681,1002,351,924,100,528,296,485
+TAIX-Ray local,worst-group band,65+,Pleural effusion,5728,2948,63,533,2352,1927,634,968,325,853,76,375,402,562
+TAIX-Ray local,"usual, referrals as pooled",All,Cardiomegaly,9438,4175,503,981,2691,3766,2343,875,548,1497,490,509,498,833
+TAIX-Ray local,"usual, referrals as pooled",All,Pleural effusion,9438,4602,658,581,3363,3503,2634,467,402,1333,528,313,492,926
+TAIX-Ray local,"usual, referrals as pooled",Women,Cardiomegaly,3432,1411,149,323,939,1491,877,358,256,530,150,178,202,262
+TAIX-Ray local,"usual, referrals as pooled",Women,Pleural effusion,3432,1756,298,221,1237,1167,899,150,118,509,218,109,182,405
+TAIX-Ray local,"usual, referrals as pooled",Men,Cardiomegaly,6006,2764,354,658,1752,2275,1466,517,292,967,340,331,296,571
+TAIX-Ray local,"usual, referrals as pooled",Men,Pleural effusion,6006,2846,360,360,2126,2336,1735,317,284,824,310,204,310,521
+TAIX-Ray local,"usual, referrals as pooled",18-39,Cardiomegaly,458,119,16,34,69,265,194,52,19,74,32,24,18,31
+TAIX-Ray local,"usual, referrals as pooled",18-39,Pleural effusion,458,191,33,25,133,217,177,24,16,50,17,14,19,46
+TAIX-Ray local,"usual, referrals as pooled",40-64,Cardiomegaly,3252,1286,203,329,754,1467,1033,282,152,499,180,159,160,317
+TAIX-Ray local,"usual, referrals as pooled",40-64,Pleural effusion,3252,1463,229,183,1051,1359,1046,171,142,430,179,106,145,318
+TAIX-Ray local,"usual, referrals as pooled",65+,Cardiomegaly,5728,2770,284,618,1868,2034,1116,541,377,924,278,326,320,485
+TAIX-Ray local,"usual, referrals as pooled",65+,Pleural effusion,5728,2948,396,373,2179,1927,1411,272,244,853,332,193,328,562
+TAIX-Ray local,"usual, false alarms as pooled",All,Cardiomegaly,9438,4175,583,648,2944,3766,2447,629,690,1497,544,359,594,833
+TAIX-Ray local,"usual, false alarms as pooled",All,Pleural effusion,9438,4602,926,0,3676,3503,2907,0,596,1333,687,0,646,926
+TAIX-Ray local,"usual, false alarms as pooled",Women,Cardiomegaly,3432,1411,172,213,1026,1491,917,254,320,530,166,126,238,262
+TAIX-Ray local,"usual, false alarms as pooled",Women,Pleural effusion,3432,1756,405,0,1351,1167,988,0,179,509,276,0,233,405
+TAIX-Ray local,"usual, false alarms as pooled",Men,Cardiomegaly,6006,2764,411,435,1918,2275,1530,375,370,967,378,233,356,571
+TAIX-Ray local,"usual, false alarms as pooled",Men,Pleural effusion,6006,2846,521,0,2325,2336,1919,0,417,824,411,0,413,521
+TAIX-Ray local,"usual, false alarms as pooled",18-39,Cardiomegaly,458,119,18,23,78,265,195,40,30,74,34,17,23,31
+TAIX-Ray local,"usual, false alarms as pooled",18-39,Pleural effusion,458,191,46,0,145,217,193,0,24,50,26,0,24,46
+TAIX-Ray local,"usual, false alarms as pooled",40-64,Cardiomegaly,3252,1286,235,216,835,1467,1069,199,199,499,197,109,193,317
+TAIX-Ray local,"usual, false alarms as pooled",40-64,Pleural effusion,3252,1463,318,0,1145,1359,1140,0,219,430,225,0,205,318
+TAIX-Ray local,"usual, false alarms as pooled",65+,Cardiomegaly,5728,2770,330,409,2031,2034,1183,390,461,924,313,233,378,485
+TAIX-Ray local,"usual, false alarms as pooled",65+,Pleural effusion,5728,2948,562,0,2386,1927,1574,0,353,853,436,0,417,562
+TAIX-Ray local,"usual, referrals as band",All,Cardiomegaly,9438,4175,371,1801,2003,3766,2107,1371,288,1497,385,831,281,833
+TAIX-Ray local,"usual, referrals as band",All,Pleural effusion,9438,4602,387,1397,2818,3503,2175,1090,238,1333,359,651,323,926
+TAIX-Ray local,"usual, referrals as band",Women,Cardiomegaly,3432,1411,122,560,729,1491,783,582,126,530,122,291,117,262
+TAIX-Ray local,"usual, referrals as band",Women,Pleural effusion,3432,1756,180,540,1036,1167,765,336,66,509,149,245,115,405
+TAIX-Ray local,"usual, referrals as band",Men,Cardiomegaly,6006,2764,249,1241,1274,2275,1324,789,162,967,263,540,164,571
+TAIX-Ray local,"usual, referrals as band",Men,Pleural effusion,6006,2846,207,857,1782,2336,1410,754,172,824,210,406,208,521
+TAIX-Ray local,"usual, referrals as band",18-39,Cardiomegaly,458,119,10,59,50,265,175,81,9,74,28,36,10,31
+TAIX-Ray local,"usual, referrals as band",18-39,Pleural effusion,458,191,20,59,112,217,153,56,8,50,9,30,11,46
+TAIX-Ray local,"usual, referrals as band",40-64,Cardiomegaly,3252,1286,162,599,525,1467,939,452,76,499,152,269,78,317
+TAIX-Ray local,"usual, referrals as band",40-64,Pleural effusion,3252,1463,142,458,863,1359,867,406,86,430,125,213,92,318
+TAIX-Ray local,"usual, referrals as band",65+,Cardiomegaly,5728,2770,199,1143,1428,2034,993,838,203,924,205,526,193,485
+TAIX-Ray local,"usual, referrals as band",65+,Pleural effusion,5728,2948,225,880,1843,1927,1155,628,144,853,225,408,220,562
+TAIX-Ray local,"usual, false alarms as band",All,Cardiomegaly,9438,4175,469,1120,2586,3766,2311,951,504,1497,475,558,464,833
+TAIX-Ray local,"usual, false alarms as band",All,Pleural effusion,9438,4602,842,142,3618,3503,2861,99,543,1333,652,64,617,926
+TAIX-Ray local,"usual, false alarms as band",Women,Cardiomegaly,3432,1411,141,364,906,1491,863,389,239,530,147,195,188,262
+TAIX-Ray local,"usual, false alarms as band",Women,Pleural effusion,3432,1756,376,50,1330,1167,975,31,161,509,264,20,225,405
+TAIX-Ray local,"usual, false alarms as band",Men,Cardiomegaly,6006,2764,328,756,1680,2275,1448,562,265,967,328,363,276,571
+TAIX-Ray local,"usual, false alarms as band",Men,Pleural effusion,6006,2846,466,92,2288,2336,1886,68,382,824,388,44,392,521
+TAIX-Ray local,"usual, false alarms as band",18-39,Cardiomegaly,458,119,15,36,68,265,191,57,17,74,31,27,16,31
+TAIX-Ray local,"usual, false alarms as band",18-39,Pleural effusion,458,191,43,3,145,217,189,6,22,50,26,0,24,46
+TAIX-Ray local,"usual, false alarms as band",40-64,Cardiomegaly,3252,1286,191,387,708,1467,1023,308,136,499,176,171,152,317
+TAIX-Ray local,"usual, false alarms as band",40-64,Pleural effusion,3252,1463,296,46,1121,1359,1123,40,196,430,212,27,191,318
+TAIX-Ray local,"usual, false alarms as band",65+,Cardiomegaly,5728,2770,263,697,1810,2034,1097,586,351,924,268,360,296,485
+TAIX-Ray local,"usual, false alarms as band",65+,Pleural effusion,5728,2948,503,93,2352,1927,1549,53,325,853,414,37,402,562
+TAIX-Ray local,"usual, exactly as many as band",All,Cardiomegaly,9438,4175,372,1800,2003,3766,2111,1363,292,1497,385,829,283,833
+TAIX-Ray local,"usual, exactly as many as band",All,Pleural effusion,9438,4602,386,1395,2821,3503,2175,1093,235,1333,354,657,322,926
+TAIX-Ray local,"usual, exactly as many as band",Women,Cardiomegaly,3432,1411,122,558,731,1491,784,579,128,530,122,289,119,262
+TAIX-Ray local,"usual, exactly as many as band",Women,Pleural effusion,3432,1756,179,540,1037,1167,765,337,65,509,148,247,114,405
+TAIX-Ray local,"usual, exactly as many as band",Men,Cardiomegaly,6006,2764,250,1242,1272,2275,1327,784,164,967,263,540,164,571
+TAIX-Ray local,"usual, exactly as many as band",Men,Pleural effusion,6006,2846,207,855,1784,2336,1410,756,170,824,206,410,208,521
+TAIX-Ray local,"usual, exactly as many as band",18-39,Cardiomegaly,458,119,10,60,49,265,175,81,9,74,28,37,9,31
+TAIX-Ray local,"usual, exactly as many as band",18-39,Pleural effusion,458,191,20,59,112,217,152,58,7,50,9,30,11,46
+TAIX-Ray local,"usual, exactly as many as band",40-64,Cardiomegaly,3252,1286,163,596,527,1467,941,447,79,499,152,268,79,317
+TAIX-Ray local,"usual, exactly as many as band",40-64,Pleural effusion,3252,1463,140,462,861,1359,868,407,84,430,124,213,93,318
+TAIX-Ray local,"usual, exactly as many as band",65+,Cardiomegaly,5728,2770,199,1144,1427,2034,995,835,204,924,205,524,195,485
+TAIX-Ray local,"usual, exactly as many as band",65+,Pleural effusion,5728,2948,226,874,1848,1927,1155,628,144,853,221,414,218,562
+TAIX-Ray unchanged,no abstention,All,Cardiomegaly,9438,4175,367,0,3808,3766,2082,0,1684,1497,382,0,1115,367
+TAIX-Ray unchanged,no abstention,All,Pleural effusion,9438,4602,311,0,4291,3503,2008,0,1495,1333,293,0,1040,311
+TAIX-Ray unchanged,no abstention,Women,Cardiomegaly,3432,1411,118,0,1293,1491,772,0,719,530,119,0,411,118
+TAIX-Ray unchanged,no abstention,Women,Pleural effusion,3432,1756,145,0,1611,1167,712,0,455,509,124,0,385,145
+TAIX-Ray unchanged,no abstention,Men,Cardiomegaly,6006,2764,249,0,2515,2275,1310,0,965,967,263,0,704,249
+TAIX-Ray unchanged,no abstention,Men,Pleural effusion,6006,2846,166,0,2680,2336,1296,0,1040,824,169,0,655,166
+TAIX-Ray unchanged,no abstention,18-39,Cardiomegaly,458,119,10,0,109,265,174,0,91,74,27,0,47,10
+TAIX-Ray unchanged,no abstention,18-39,Pleural effusion,458,191,16,0,175,217,141,0,76,50,9,0,41,16
+TAIX-Ray unchanged,no abstention,40-64,Cardiomegaly,3252,1286,155,0,1131,1467,934,0,533,499,147,0,352,155
+TAIX-Ray unchanged,no abstention,40-64,Pleural effusion,3252,1463,116,0,1347,1359,811,0,548,430,107,0,323,116
+TAIX-Ray unchanged,no abstention,65+,Cardiomegaly,5728,2770,202,0,2568,2034,974,0,1060,924,208,0,716,202
+TAIX-Ray unchanged,no abstention,65+,Pleural effusion,5728,2948,179,0,2769,1927,1056,0,871,853,177,0,676,179
+TAIX-Ray unchanged,"usual, 20%",All,Cardiomegaly,9438,4175,66,1044,3065,3766,933,2051,782,1497,70,765,662,367
+TAIX-Ray unchanged,"usual, 20%",All,Pleural effusion,9438,4602,32,655,3915,3503,486,2191,826,1333,39,519,775,311
+TAIX-Ray unchanged,"usual, 20%",Women,Cardiomegaly,3432,1411,19,329,1063,1491,349,784,358,530,22,251,257,118
+TAIX-Ray unchanged,"usual, 20%",Women,Pleural effusion,3432,1756,14,293,1449,1167,167,748,252,509,15,213,281,145
+TAIX-Ray unchanged,"usual, 20%",Men,Cardiomegaly,6006,2764,47,715,2002,2275,584,1267,424,967,48,514,405,249
+TAIX-Ray unchanged,"usual, 20%",Men,Pleural effusion,6006,2846,18,362,2466,2336,319,1443,574,824,24,306,494,166
+TAIX-Ray unchanged,"usual, 20%",18-39,Cardiomegaly,458,119,2,34,83,265,88,139,38,74,3,45,26,10
+TAIX-Ray unchanged,"usual, 20%",18-39,Pleural effusion,458,191,4,31,156,217,37,141,39,50,2,19,29,16
+TAIX-Ray unchanged,"usual, 20%",40-64,Cardiomegaly,3252,1286,37,380,869,1467,445,794,228,499,32,254,213,155
+TAIX-Ray unchanged,"usual, 20%",40-64,Pleural effusion,3252,1463,18,223,1222,1359,241,821,297,430,15,175,240,116
+TAIX-Ray unchanged,"usual, 20%",65+,Cardiomegaly,5728,2770,27,630,2113,2034,400,1118,516,924,35,466,423,202
+TAIX-Ray unchanged,"usual, 20%",65+,Pleural effusion,5728,2948,10,401,2537,1927,208,1229,490,853,22,325,506,179
+TAIX-Ray unchanged,"usual, 30%",All,Cardiomegaly,9438,4175,102,750,3323,3766,1249,1523,994,1497,123,559,815,367
+TAIX-Ray unchanged,"usual, 30%",All,Pleural effusion,9438,4602,56,574,3972,3503,777,1832,894,1333,81,426,826,311
+TAIX-Ray unchanged,"usual, 30%",Women,Cardiomegaly,3432,1411,30,238,1143,1491,467,571,453,530,33,189,308,118
+TAIX-Ray unchanged,"usual, 30%",Women,Pleural effusion,3432,1756,28,261,1467,1167,279,616,272,509,38,168,303,145
+TAIX-Ray unchanged,"usual, 30%",Men,Cardiomegaly,6006,2764,72,512,2180,2275,782,952,541,967,90,370,507,249
+TAIX-Ray unchanged,"usual, 30%",Men,Pleural effusion,6006,2846,28,313,2505,2336,498,1216,622,824,43,258,523,166
+TAIX-Ray unchanged,"usual, 30%",18-39,Cardiomegaly,458,119,2,29,88,265,112,99,54,74,8,33,33,10
+TAIX-Ray unchanged,"usual, 30%",18-39,Pleural effusion,458,191,4,29,158,217,55,119,43,50,5,10,35,16
+TAIX-Ray unchanged,"usual, 30%",40-64,Cardiomegaly,3252,1286,52,273,961,1467,581,585,301,499,51,186,262,155
+TAIX-Ray unchanged,"usual, 30%",40-64,Pleural effusion,3252,1463,28,190,1245,1359,356,682,321,430,35,136,259,116
+TAIX-Ray unchanged,"usual, 30%",65+,Cardiomegaly,5728,2770,48,448,2274,2034,556,839,639,924,64,340,520,202
+TAIX-Ray unchanged,"usual, 30%",65+,Pleural effusion,5728,2948,24,355,2569,1927,366,1031,530,853,41,280,532,179
+TAIX-Ray unchanged,pooled band,All,Cardiomegaly,9438,4175,81,56,4038,3766,1085,342,2339,1497,100,63,1334,367
+TAIX-Ray unchanged,pooled band,All,Pleural effusion,9438,4602,15,88,4499,3503,306,838,2359,1333,23,97,1213,311
+TAIX-Ray unchanged,pooled band,Women,Cardiomegaly,3432,1411,24,18,1369,1491,407,131,953,530,26,18,486,118
+TAIX-Ray unchanged,pooled band,Women,Pleural effusion,3432,1756,6,47,1703,1167,106,315,746,509,10,47,452,145
+TAIX-Ray unchanged,pooled band,Men,Cardiomegaly,6006,2764,57,38,2669,2275,678,211,1386,967,74,45,848,249
+TAIX-Ray unchanged,pooled band,Men,Pleural effusion,6006,2846,9,41,2796,2336,200,523,1613,824,13,50,761,166
+TAIX-Ray unchanged,pooled band,18-39,Cardiomegaly,458,119,2,0,117,265,95,33,137,74,6,4,64,10
+TAIX-Ray unchanged,pooled band,18-39,Pleural effusion,458,191,3,3,185,217,23,59,135,50,2,4,44,16
+TAIX-Ray unchanged,pooled band,40-64,Cardiomegaly,3252,1286,44,23,1219,1467,513,146,808,499,41,25,433,155
+TAIX-Ray unchanged,pooled band,40-64,Pleural effusion,3252,1463,8,34,1421,1359,166,327,866,430,7,40,383,116
+TAIX-Ray unchanged,pooled band,65+,Cardiomegaly,5728,2770,35,33,2702,2034,477,163,1394,924,53,34,837,202
+TAIX-Ray unchanged,pooled band,65+,Pleural effusion,5728,2948,4,51,2893,1927,117,452,1358,853,14,53,786,179
+TAIX-Ray unchanged,worst-group band,All,Cardiomegaly,9438,4175,34,416,3725,3766,642,1643,1481,1497,30,422,1045,367
+TAIX-Ray unchanged,worst-group band,All,Pleural effusion,9438,4602,2,435,4165,3503,38,2245,1220,1333,5,378,950,311
+TAIX-Ray unchanged,worst-group band,Women,Cardiomegaly,3432,1411,8,129,1274,1491,240,609,642,530,9,132,389,118
+TAIX-Ray unchanged,worst-group band,Women,Pleural effusion,3432,1756,1,200,1555,1167,13,783,371,509,2,157,350,145
+TAIX-Ray unchanged,worst-group band,Men,Cardiomegaly,6006,2764,26,287,2451,2275,402,1034,839,967,21,290,656,249
+TAIX-Ray unchanged,worst-group band,Men,Pleural effusion,6006,2846,1,235,2610,2336,25,1462,849,824,3,221,600,166
+TAIX-Ray unchanged,worst-group band,18-39,Cardiomegaly,458,119,0,13,106,265,63,128,74,74,1,29,44,10
+TAIX-Ray unchanged,worst-group band,18-39,Pleural effusion,458,191,1,23,167,217,1,156,60,50,0,11,39,16
+TAIX-Ray unchanged,worst-group band,40-64,Cardiomegaly,3252,1286,18,168,1100,1467,313,699,455,499,13,154,332,155
+TAIX-Ray unchanged,worst-group band,40-64,Pleural effusion,3252,1463,1,155,1307,1359,29,880,450,430,3,127,300,116
+TAIX-Ray unchanged,worst-group band,65+,Cardiomegaly,5728,2770,16,235,2519,2034,266,816,952,924,16,239,669,202
+TAIX-Ray unchanged,worst-group band,65+,Pleural effusion,5728,2948,0,257,2691,1927,8,1209,710,853,2,240,611,179
+TAIX-Ray unchanged,"usual, referrals as pooled",All,Cardiomegaly,9438,4175,313,100,3762,3766,1952,261,1553,1497,327,100,1070,367
+TAIX-Ray unchanged,"usual, referrals as pooled",All,Pleural effusion,9438,4602,203,228,4171,3503,1635,636,1232,1333,221,159,953,311
+TAIX-Ray unchanged,"usual, referrals as pooled",Women,Cardiomegaly,3432,1411,99,29,1283,1491,730,91,670,530,102,32,396,118
+TAIX-Ray unchanged,"usual, referrals as pooled",Women,Pleural effusion,3432,1756,92,106,1558,1167,588,203,376,509,94,65,350,145
+TAIX-Ray unchanged,"usual, referrals as pooled",Men,Cardiomegaly,6006,2764,214,71,2479,2275,1222,170,883,967,225,68,674,249
+TAIX-Ray unchanged,"usual, referrals as pooled",Men,Pleural effusion,6006,2846,111,122,2613,2336,1047,433,856,824,127,94,603,166
+TAIX-Ray unchanged,"usual, referrals as pooled",18-39,Cardiomegaly,458,119,9,2,108,265,169,16,80,74,22,8,44,10
+TAIX-Ray unchanged,"usual, referrals as pooled",18-39,Pleural effusion,458,191,12,12,167,217,112,44,61,50,8,3,39,16
+TAIX-Ray unchanged,"usual, referrals as pooled",40-64,Cardiomegaly,3252,1286,138,37,1111,1467,878,107,482,499,128,29,342,155
+TAIX-Ray unchanged,"usual, referrals as pooled",40-64,Pleural effusion,3252,1463,75,78,1310,1359,678,226,455,430,82,47,301,116
+TAIX-Ray unchanged,"usual, referrals as pooled",65+,Cardiomegaly,5728,2770,166,61,2543,2034,905,138,991,924,177,63,684,202
+TAIX-Ray unchanged,"usual, referrals as pooled",65+,Pleural effusion,5728,2948,116,138,2694,1927,845,366,716,853,131,109,613,179
+TAIX-Ray unchanged,"usual, false alarms as pooled",All,Cardiomegaly,9438,4175,367,0,3808,3766,2082,0,1684,1497,382,0,1115,367
+TAIX-Ray unchanged,"usual, false alarms as pooled",All,Pleural effusion,9438,4602,311,0,4291,3503,2008,0,1495,1333,293,0,1040,311
+TAIX-Ray unchanged,"usual, false alarms as pooled",Women,Cardiomegaly,3432,1411,118,0,1293,1491,772,0,719,530,119,0,411,118
+TAIX-Ray unchanged,"usual, false alarms as pooled",Women,Pleural effusion,3432,1756,145,0,1611,1167,712,0,455,509,124,0,385,145
+TAIX-Ray unchanged,"usual, false alarms as pooled",Men,Cardiomegaly,6006,2764,249,0,2515,2275,1310,0,965,967,263,0,704,249
+TAIX-Ray unchanged,"usual, false alarms as pooled",Men,Pleural effusion,6006,2846,166,0,2680,2336,1296,0,1040,824,169,0,655,166
+TAIX-Ray unchanged,"usual, false alarms as pooled",18-39,Cardiomegaly,458,119,10,0,109,265,174,0,91,74,27,0,47,10
+TAIX-Ray unchanged,"usual, false alarms as pooled",18-39,Pleural effusion,458,191,16,0,175,217,141,0,76,50,9,0,41,16
+TAIX-Ray unchanged,"usual, false alarms as pooled",40-64,Cardiomegaly,3252,1286,155,0,1131,1467,934,0,533,499,147,0,352,155
+TAIX-Ray unchanged,"usual, false alarms as pooled",40-64,Pleural effusion,3252,1463,116,0,1347,1359,811,0,548,430,107,0,323,116
+TAIX-Ray unchanged,"usual, false alarms as pooled",65+,Cardiomegaly,5728,2770,202,0,2568,2034,974,0,1060,924,208,0,716,202
+TAIX-Ray unchanged,"usual, false alarms as pooled",65+,Pleural effusion,5728,2948,179,0,2769,1927,1056,0,871,853,177,0,676,179
+TAIX-Ray unchanged,"usual, referrals as band",All,Cardiomegaly,9438,4175,124,651,3400,3766,1358,1336,1072,1497,150,494,853,367
+TAIX-Ray unchanged,"usual, referrals as band",All,Pleural effusion,9438,4602,44,610,3948,3503,659,1984,860,1333,62,464,807,311
+TAIX-Ray unchanged,"usual, referrals as band",Women,Cardiomegaly,3432,1411,37,206,1168,1491,512,495,484,530,40,169,321,118
+TAIX-Ray unchanged,"usual, referrals as band",Women,Pleural effusion,3432,1756,21,277,1458,1167,240,664,263,509,25,191,293,145
+TAIX-Ray unchanged,"usual, referrals as band",Men,Cardiomegaly,6006,2764,87,445,2232,2275,846,841,588,967,110,325,532,249
+TAIX-Ray unchanged,"usual, referrals as band",Men,Pleural effusion,6006,2846,23,333,2490,2336,419,1320,597,824,37,273,514,166
+TAIX-Ray unchanged,"usual, referrals as band",18-39,Cardiomegaly,458,119,2,26,91,265,122,83,60,74,10,29,35,10
+TAIX-Ray unchanged,"usual, referrals as band",18-39,Pleural effusion,458,191,4,30,157,217,47,129,41,50,3,15,32,16
+TAIX-Ray unchanged,"usual, referrals as band",40-64,Cardiomegaly,3252,1286,60,237,989,1467,628,519,320,499,58,164,277,155
+TAIX-Ray unchanged,"usual, referrals as band",40-64,Pleural effusion,3252,1463,23,204,1236,1359,308,743,308,430,28,150,252,116
+TAIX-Ray unchanged,"usual, referrals as band",65+,Cardiomegaly,5728,2770,62,388,2320,2034,608,734,692,924,82,301,541,202
+TAIX-Ray unchanged,"usual, referrals as band",65+,Pleural effusion,5728,2948,17,376,2555,1927,304,1112,511,853,31,299,523,179
+TAIX-Ray unchanged,"usual, false alarms as band",All,Cardiomegaly,9438,4175,289,160,3726,3766,1893,392,1481,1497,307,145,1045,367
+TAIX-Ray unchanged,"usual, false alarms as band",All,Pleural effusion,9438,4602,196,241,4165,3503,1620,663,1220,1333,218,164,951,311
+TAIX-Ray unchanged,"usual, false alarms as band",Women,Cardiomegaly,3432,1411,95,41,1275,1491,717,132,642,530,96,45,389,118
+TAIX-Ray unchanged,"usual, false alarms as band",Women,Pleural effusion,3432,1756,89,112,1555,1167,582,214,371,509,92,67,350,145
+TAIX-Ray unchanged,"usual, false alarms as band",Men,Cardiomegaly,6006,2764,194,119,2451,2275,1176,260,839,967,211,100,656,249
+TAIX-Ray unchanged,"usual, false alarms as band",Men,Pleural effusion,6006,2846,107,129,2610,2336,1038,449,849,824,126,97,601,166
+TAIX-Ray unchanged,"usual, false alarms as band",18-39,Cardiomegaly,458,119,9,4,106,265,167,24,74,74,20,10,44,10
+TAIX-Ray unchanged,"usual, false alarms as band",18-39,Pleural effusion,458,191,12,12,167,217,111,46,60,50,8,3,39,16
+TAIX-Ray unchanged,"usual, false alarms as band",40-64,Cardiomegaly,3252,1286,128,58,1100,1467,859,153,455,499,122,45,332,155
+TAIX-Ray unchanged,"usual, false alarms as band",40-64,Pleural effusion,3252,1463,74,82,1307,1359,669,240,450,430,82,48,300,116
+TAIX-Ray unchanged,"usual, false alarms as band",65+,Cardiomegaly,5728,2770,152,98,2520,2034,867,215,952,924,165,90,669,202
+TAIX-Ray unchanged,"usual, false alarms as band",65+,Pleural effusion,5728,2948,110,147,2691,1927,840,377,710,853,128,113,612,179
+TAIX-Ray unchanged,"usual, exactly as many as band",All,Cardiomegaly,9438,4175,124,651,3400,3766,1358,1336,1072,1497,150,494,853,367
+TAIX-Ray unchanged,"usual, exactly as many as band",All,Pleural effusion,9438,4602,44,610,3948,3503,659,1984,860,1333,62,464,807,311
+TAIX-Ray unchanged,"usual, exactly as many as band",Women,Cardiomegaly,3432,1411,37,206,1168,1491,512,495,484,530,40,169,321,118
+TAIX-Ray unchanged,"usual, exactly as many as band",Women,Pleural effusion,3432,1756,21,277,1458,1167,240,664,263,509,25,191,293,145
+TAIX-Ray unchanged,"usual, exactly as many as band",Men,Cardiomegaly,6006,2764,87,445,2232,2275,846,841,588,967,110,325,532,249
+TAIX-Ray unchanged,"usual, exactly as many as band",Men,Pleural effusion,6006,2846,23,333,2490,2336,419,1320,597,824,37,273,514,166
+TAIX-Ray unchanged,"usual, exactly as many as band",18-39,Cardiomegaly,458,119,2,26,91,265,122,83,60,74,10,29,35,10
+TAIX-Ray unchanged,"usual, exactly as many as band",18-39,Pleural effusion,458,191,4,30,157,217,47,129,41,50,3,15,32,16
+TAIX-Ray unchanged,"usual, exactly as many as band",40-64,Cardiomegaly,3252,1286,60,237,989,1467,628,519,320,499,58,164,277,155
+TAIX-Ray unchanged,"usual, exactly as many as band",40-64,Pleural effusion,3252,1463,23,204,1236,1359,308,743,308,430,28,150,252,116
+TAIX-Ray unchanged,"usual, exactly as many as band",65+,Cardiomegaly,5728,2770,62,388,2320,2034,608,734,692,924,82,301,541,202
+TAIX-Ray unchanged,"usual, exactly as many as band",65+,Pleural effusion,5728,2948,17,376,2555,1927,304,1112,511,853,31,299,523,179

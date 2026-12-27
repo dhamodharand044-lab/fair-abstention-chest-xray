@@ -1,0 +1,100 @@
+{
+ "model": "medgemma",
+ "xrays": 40,
+ "seconds_per_xray": {
+  "16bit": 2.07,
+  "image32": 2.27,
+  "mixed32": 2.29,
+  "full32": 3.78
+ },
+ "spread_by_finding": {
+  "Cardiomegaly": 4.169,
+  "Pleural effusion": 7.812,
+  "Atelectasis": 4.231,
+  "Pneumothorax": 3.671,
+  "Lung opacity": 6.035
+ },
+ "16bit against full32": {
+  "rank_agreement": 0.9993,
+  "error_share": 0.0199,
+  "error_share_by_finding": {
+   "Cardiomegaly": 0.0225,
+   "Pleural effusion": 0.0126,
+   "Atelectasis": 0.025,
+   "Pneumothorax": 0.0289,
+   "Lung opacity": 0.0182
+  },
+  "average_shift_by_finding": {
+   "Cardiomegaly": 0.081,
+   "Pleural effusion": 0.088,
+   "Atelectasis": 0.07,
+   "Pneumothorax": 0.07,
+   "Lung opacity": 0.073
+  },
+  "rank_by_finding": {
+   "Cardiomegaly": 0.9959,
+   "Pleural effusion": 0.9981,
+   "Atelectasis": 0.9998,
+   "Pneumothorax": 0.9951,
+   "Lung opacity": 0.9998
+  },
+  "largest_difference_one_wording": 0.476,
+  "passes": true
+ },
+ "image32 against full32": {
+  "rank_agreement": 0.9994,
+  "error_share": 0.0167,
+  "error_share_by_finding": {
+   "Cardiomegaly": 0.0216,
+   "Pleural effusion": 0.0106,
+   "Atelectasis": 0.02,
+   "Pneumothorax": 0.0238,
+   "Lung opacity": 0.0147
+  },
+  "average_shift_by_finding": {
+   "Cardiomegaly": 0.072,
+   "Pleural effusion": 0.07,
+   "Atelectasis": 0.062,
+   "Pneumothorax": 0.07,
+   "Lung opacity": 0.063
+  },
+  "rank_by_finding": {
+   "Cardiomegaly": 0.9946,
+   "Pleural effusion": 0.9989,
+   "Atelectasis": 0.9994,
+   "Pneumothorax": 0.9957,
+   "Lung opacity": 0.9996
+  },
+  "largest_difference_one_wording": 0.442,
+  "passes": true
+ },
+ "mixed32 against full32": {
+  "rank_agreement": 0.9998,
+  "error_share": 0.0144,
+  "error_share_by_finding": {
+   "Cardiomegaly": 0.0133,
+   "Pleural effusion": 0.0074,
+   "Atelectasis": 0.0249,
+   "Pneumothorax": 0.0161,
+   "Lung opacity": 0.0138
+  },
+  "average_shift_by_finding": {
+   "Cardiomegaly": 0.046,
+   "Pleural effusion": 0.051,
+   "Atelectasis": 0.095,
+   "Pneumothorax": 0.046,
+   "Lung opacity": 0.074
+  },
+  "rank_by_finding": {
+   "Cardiomegaly": 0.9983,
+   "Pleural effusion": 0.9989,
+   "Atelectasis": 0.9998,
+   "Pneumothorax": 0.9989,
+   "Lung opacity": 0.9996
+  },
+  "largest_difference_one_wording": 0.448,
+  "passes": true
+ },
+ "use": "16bit",
+ "peak_video_memory_gb": 4.04
+}

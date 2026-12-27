@@ -1,0 +1,21 @@
+{
+ "same_xrays_scored_twice": {
+  "medgemma": {
+   "xrays_in_both": 2000,
+   "largest_difference": 0.0,
+   "rank_agreement": 0.9999999999999998,
+   "same_wording": true
+  },
+  "qwen": {
+   "xrays_in_both": 2000,
+   "largest_difference": 0.0,
+   "rank_agreement": 1.0,
+   "same_wording": true
+  }
+ },
+ "model_versions": {
+  "google/medgemma-1.5-4b-it": "91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b",
+  "google/gemma-3-4b-it": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "Qwen/Qwen3-VL-4B-Instruct": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+ }
+}

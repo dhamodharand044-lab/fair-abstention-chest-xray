@@ -1,0 +1,17 @@
+{
+ "nih_study.csv": "2cbc5357a07fb09163ee43b4fb93851acbf73aca924cc12a4edd1afe6207bae3",
+ "rsna_study.csv": "8d73beab232d2182a90bbd547c0187509eb0a02742322b1959952a4982034c12",
+ "taix_study.csv": "13d541cce2ad31374d2a63e42a23f86bc58401adae4321575ee8592f2c1d8500",
+ "phase2_scores_densenet.csv": "bbcf36bb44f817f030d21f63b1930b0144193f6fb770e78118031b8ec1887077",
+ "phase2_scores_gemma.csv": "73c7a3c78c266a5678ab19f38aef26270355556556daf980958338effd404406",
+ "phase2_scores_gemma_16bitmath.csv": "ee8f637ef91889c350bfbf45a46b2c147a47fd7f65325b479b3ab1c12ca375e1",
+ "phase2_scores_medgemma.csv": "3b0e46a65b1ba7440b31b03e2759a16c9f1b03a57f36f15f4554a9e338dcb819",
+ "phase2_scores_medgemma_16bit.csv": "2cbf7fa0aad9eb2fcd87895fab11a50c0a21ff5f55d2c7dd616cf70784b375d2",
+ "phase2_scores_medgemma_wording1.csv": "98cb0e8c9452e221404d5c3f26c3084dffbc22d98968f1e0b87c3d2ad729bc4c",
+ "phase2_scores_qwen.csv": "bc4f13c3faaa65180cffc7bb5f187c58dc4ba7c43deb77f6cec7ee4d72c0b6f5",
+ "phase2_scores_qwen_wording1.csv": "7e117c1bb09473651be4df2970a98bbbff89470b4571f5ce07a0e5fdf8224c36",
+ "phase7_scores_medgemma_16bit.csv": "0bf4778c3f5a8e4f86ab65b4664858b1d4b22e12741e6369ad35f5649a3ad099",
+ "scores_medgemma_nih.csv": "c729e5c79b87225274a214e22c974b3f81db65bdf638987c49a7591c019d07d8",
+ "scores_medgemma_taix.csv": "84e5f82425754b50770e715bb5426ff8379db7c2332f6298b439101ce3fccc45",
+ "scores_qwen_nih.csv": "00a3b192d7c77a1948acad85e68c4a868e511aa76ae30bb4e074f349917087b4"
+}

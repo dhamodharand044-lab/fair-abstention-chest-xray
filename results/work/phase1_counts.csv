@@ -1,0 +1,46 @@
+dataset,finding,axis,group,patients,sick,sick_share,use
+nih,Cardiomegaly,sex,Female,13532,412,0.0304,main
+nih,Cardiomegaly,sex,Male,15792,298,0.0189,main
+nih,Pleural effusion,sex,Female,13532,850,0.0628,main
+nih,Pleural effusion,sex,Male,15792,855,0.0541,main
+nih,Atelectasis,sex,Female,13532,770,0.0569,main
+nih,Atelectasis,sex,Male,15792,1151,0.0729,main
+nih,Pneumothorax,sex,Female,13532,251,0.0185,main
+nih,Pneumothorax,sex,Male,15792,182,0.0115,wide interval
+nih,Cardiomegaly,age_group,18-39,9072,173,0.0191,wide interval
+nih,Cardiomegaly,age_group,40-64,16296,381,0.0234,main
+nih,Cardiomegaly,age_group,65+,3956,156,0.0394,wide interval
+nih,Pleural effusion,age_group,18-39,9072,351,0.0387,main
+nih,Pleural effusion,age_group,40-64,16296,1020,0.0626,main
+nih,Pleural effusion,age_group,65+,3956,334,0.0844,main
+nih,Atelectasis,age_group,18-39,9072,325,0.0358,main
+nih,Atelectasis,age_group,40-64,16296,1179,0.0723,main
+nih,Atelectasis,age_group,65+,3956,417,0.1054,main
+nih,Pneumothorax,age_group,18-39,9072,116,0.0128,wide interval
+nih,Pneumothorax,age_group,40-64,16296,247,0.0152,main
+nih,Pneumothorax,age_group,65+,3956,70,0.0177,too few
+rsna,Lung opacity,sex,Female,5269,591,0.1122,main
+rsna,Lung opacity,sex,Male,6392,829,0.1297,main
+rsna,Lung opacity,age_group,18-39,3235,390,0.1206,main
+rsna,Lung opacity,age_group,40-64,6649,777,0.1169,main
+rsna,Lung opacity,age_group,65+,1777,253,0.1424,main
+taix,Cardiomegaly,sex,Female,2902,1411,0.4862,main
+taix,Cardiomegaly,sex,Male,5039,2764,0.5485,main
+taix,Pleural effusion,sex,Female,2923,1756,0.6008,main
+taix,Pleural effusion,sex,Male,5182,2846,0.5492,main
+taix,Atelectasis,sex,Female,3151,2496,0.7921,main
+taix,Atelectasis,sex,Male,5537,4409,0.7963,main
+taix,Lung opacity,sex,Female,3068,1116,0.3638,main
+taix,Lung opacity,sex,Male,5394,2210,0.4097,main
+taix,Cardiomegaly,age_group,18-39,384,119,0.3099,wide interval
+taix,Cardiomegaly,age_group,40-64,2753,1286,0.4671,main
+taix,Cardiomegaly,age_group,65+,4804,2770,0.5766,main
+taix,Pleural effusion,age_group,18-39,408,191,0.4681,wide interval
+taix,Pleural effusion,age_group,40-64,2822,1463,0.5184,main
+taix,Pleural effusion,age_group,65+,4875,2948,0.6047,main
+taix,Atelectasis,age_group,18-39,422,319,0.7559,main
+taix,Atelectasis,age_group,40-64,2990,2358,0.7886,main
+taix,Atelectasis,age_group,65+,5276,4228,0.8014,main
+taix,Lung opacity,age_group,18-39,417,204,0.4892,main
+taix,Lung opacity,age_group,40-64,2916,1087,0.3728,main
+taix,Lung opacity,age_group,65+,5129,2035,0.3968,main

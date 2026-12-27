@@ -1,0 +1,10 @@
+{
+ "part_A_group_finding_rule_rows_that_agree": "80 of 80",
+ "part_B_largest_difference_in_gaps": 0,
+ "16_bit": {
+  "women_missed": 0.23904382470119523,
+  "men_missed": 0.14285714285714285,
+  "sick": 433
+ },
+ "agrees": true
+}

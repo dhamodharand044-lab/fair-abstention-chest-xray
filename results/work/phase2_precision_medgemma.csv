@@ -1,0 +1,5 @@
+finding,xrays,rank_agreement,auroc_4bit,auroc_16bit
+Cardiomegaly,100,0.975,0.955,0.949
+Pleural effusion,100,0.96,0.865,0.854
+Atelectasis,100,0.986,0.772,0.775
+Pneumothorax,100,0.932,0.857,0.857

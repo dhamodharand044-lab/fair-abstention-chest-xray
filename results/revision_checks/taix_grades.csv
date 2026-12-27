@@ -1,0 +1,25 @@
+finding,group,patients,grade 0,grade 1,grade 2,grade 3,grade 4,no grade
+Cardiomegaly,All,9438,3766,1497,3895,280,0,0
+Cardiomegaly,Women,3432,1491,530,1307,104,0,0
+Cardiomegaly,Men,6006,2275,967,2588,176,0,0
+Cardiomegaly,18-39,458,265,74,108,11,0,0
+Cardiomegaly,40-64,3252,1467,499,1206,80,0,0
+Cardiomegaly,65+,5728,2034,924,2581,189,0,0
+Pleural effusion,All,9438,3503,1333,3877,699,26,0
+Pleural effusion,Women,3432,1167,509,1481,262,13,0
+Pleural effusion,Men,6006,2336,824,2396,437,13,0
+Pleural effusion,18-39,458,217,50,150,37,4,0
+Pleural effusion,40-64,3252,1359,430,1243,210,10,0
+Pleural effusion,65+,5728,1927,853,2484,452,12,0
+Atelectasis,All,9438,1783,750,6017,840,48,0
+Atelectasis,Women,3432,655,281,2188,287,21,0
+Atelectasis,Men,6006,1128,469,3829,553,27,0
+Atelectasis,18-39,458,103,36,249,63,7,0
+Atelectasis,40-64,3252,632,262,2034,301,23,0
+Atelectasis,65+,5728,1048,452,3734,476,18,0
+Lung opacity,All,9438,5136,976,2353,857,116,0
+Lung opacity,Women,3432,1952,364,801,281,34,0
+Lung opacity,Men,6006,3184,612,1552,576,82,0
+Lung opacity,18-39,458,213,41,125,74,5,0
+Lung opacity,40-64,3252,1829,336,759,280,48,0
+Lung opacity,65+,5728,3094,599,1469,503,63,0

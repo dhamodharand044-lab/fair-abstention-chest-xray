@@ -1,0 +1,33 @@
+{
+ "model": "gemma",
+ "seconds_per_xray": 3.853,
+ "wording": "70107422+full32",
+ "median_answer_mass": {
+  "mass|0": 1.0,
+  "mass|1": 1.0,
+  "mass|2": 1.0,
+  "mass|3": 1.0,
+  "mass|4": 1.0,
+  "mass|rating": 1.0
+ },
+ "main_run_xrays": 8030,
+ "main_run_hours": 8.6,
+ "tokens_match": true,
+ "ordinary_seconds": 53.8,
+ "repeat_max_diff": 0.0,
+ "fast_vs_ordinary_max_diff": 0.000202178955078125,
+ "fast_vs_ordinary_rank_agreement": 0.9999999999999998,
+ "error_of_mean_score": 3.0510710897091127e-05,
+ "spread_between_xrays": 2.7947871762849426,
+ "gate": {
+  "3 of 4 findings at AUROC 0.70 or more, test mix": false,
+  "3 of 4 findings at AUROC 0.70 or more, natural mix": false,
+  "yes/no answers hold at least 80% of the probability": true,
+  "rating digits hold at least 80% (if not, only the rating is dropped)": true,
+  "fast method ranks answers as the ordinary one does (0.99 or more)": true,
+  "fast method error is at most 10% of the spread between X-rays": true,
+  "same X-ray twice gives the same score (within 0.05)": true,
+  "prompt tokens identical": true
+ },
+ "peak_video_memory_gb": 4.04
+}

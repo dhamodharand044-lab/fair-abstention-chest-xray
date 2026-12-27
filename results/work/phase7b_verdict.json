@@ -1,0 +1,26 @@
+{
+ "rule_1_safety": {
+  "pass": true,
+  "pairs_shown": 5
+ },
+ "rule_2_cost": {
+  "pass": true,
+  "referred": 0.2420890146642655,
+  "interval": [
+   0.19286296201011918,
+   0.2907983877883543
+  ]
+ },
+ "rule_3_better_than_equal_referrals": {
+  "pass": true,
+  "difference": -0.07509881422924902,
+  "interval": [
+   -0.10328686998021186,
+   -0.047619047619047616
+  ]
+ },
+ "auroc_radiologists": 0.8982066011929403,
+ "auroc_nih_labels": 0.5890250006716258,
+ "sick_radiologists": 1420,
+ "sick_nih_labels": 4823
+}

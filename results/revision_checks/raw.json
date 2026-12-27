@@ -1,0 +1,130 @@
+{
+ "taix_columns": [
+  "UID",
+  "Fold",
+  "Split",
+  "PatientID",
+  "PhysicianID",
+  "StudyDate",
+  "Age",
+  "Sex",
+  "HeartSize",
+  "PulmonaryCongestion",
+  "PleuralEffusion_Right",
+  "PleuralEffusion_Left",
+  "PulmonaryOpacities_Right",
+  "PulmonaryOpacities_Left",
+  "Atelectasis_Right",
+  "Atelectasis_Left",
+  "Image"
+ ],
+ "taix_study_matched": 9438,
+ "taix_age_in_days": [
+  6575.0,
+  37383.0
+ ],
+ "taix_age_largest_error_years": 0.0,
+ "taix_values": {
+  "HeartSize": {
+   "0": 14262,
+   "1": 6230,
+   "2": 20553,
+   "3": 1883
+  },
+  "PleuralEffusion_Right": {
+   "0": 21405,
+   "1": 4920,
+   "2": 12957,
+   "3": 3567,
+   "4": 79
+  },
+  "PleuralEffusion_Left": {
+   "0": 14939,
+   "1": 6299,
+   "2": 18873,
+   "3": 2732,
+   "4": 85
+  },
+  "Atelectasis_Right": {
+   "0": 11342,
+   "1": 2868,
+   "2": 23817,
+   "3": 4717,
+   "4": 184
+  },
+  "Atelectasis_Left": {
+   "0": 9756,
+   "1": 2956,
+   "2": 26558,
+   "3": 3513,
+   "4": 145
+  },
+  "PulmonaryOpacities_Right": {
+   "0": 21121,
+   "1": 4251,
+   "2": 11748,
+   "3": 5070,
+   "4": 738
+  },
+  "PulmonaryOpacities_Left": {
+   "0": 24881,
+   "1": 3985,
+   "2": 9910,
+   "3": 3665,
+   "4": 487
+  }
+ },
+ "taix_one_side_missing": {
+  "Pleural effusion": 0,
+  "Atelectasis": 0,
+  "Lung opacity": 0
+ },
+ "taix_different_PhysicianID": {
+  "all test X-rays": 125,
+  "study X-rays": 115,
+  "study X-rays without one": 0,
+  "largest share of one reader in the study": 0.03411739775376139
+ },
+ "rsna_flow": {
+  "X-rays with a final reading": 29684,
+  "found in NIH": 29684,
+  "patients": 12233,
+  "X-rays of adults": 28198,
+  "adults": 11661,
+  "studied": 11661
+ },
+ "rsna_X-rays_per_adult": {
+  "count": 11661.0,
+  "mean": 2.418145956607495,
+  "std": 3.674737832862759,
+  "min": 1.0,
+  "25%": 1.0,
+  "50%": 1.0,
+  "75%": 2.0,
+  "max": 74.0
+ },
+ "rsna_final_readings": {
+  "all": {
+   "No Lung Opacity / Not Normal": 12788,
+   "Normal": 9790,
+   "Lung Opacity": 7106
+  },
+  "studied": {
+   "Normal": 6003,
+   "No Lung Opacity / Not Normal": 4238,
+   "Lung Opacity": 1420
+  }
+ },
+ "rsna_subset_group": {
+  "all": {
+   "0": 17984,
+   "1": 5867,
+   "2": 5833
+  },
+  "studied": {
+   "0": 6981,
+   "2": 2358,
+   "1": 2322
+  }
+ }
+}

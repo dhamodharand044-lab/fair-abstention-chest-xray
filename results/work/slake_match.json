@@ -1,0 +1,14 @@
+{
+ "mark": 0.9649201714992524,
+ "altered_copies_recovered": 0.488,
+ "method_ok": false,
+ "slake_chest_xrays": 179,
+ "matched": 179,
+ "matched_in_slake_training_part": 86,
+ "correlation_of_matches_lowest_and_median": [
+  0.9999996423721313,
+  1.0
+ ],
+ "patients_matched": 177,
+ "study_patients_left_out": 170
+}
